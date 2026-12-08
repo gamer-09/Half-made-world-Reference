@@ -44781,5 +44781,35 @@
     "description": "Eternal Hollow: Cavern of Devouring is one of Ruby Divina's 14 Human Realm ruler skills.",
     "createdAt": "2026-11-03T00:00:00.000Z",
     "updatedAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "id": "link-dorm-1",
+    "source": "The Academy Dormitory System",
+    "target": "Elyndor Academy",
+    "type": "part of",
+    "label": "Part of",
+    "description": "The dormitory system is part of Elyndor Academy's student housing.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dorm-2",
+    "source": "The Academy Dormitory System",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "The 12 dormitory halls stand on the Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dorm-3",
+    "source": "The Academy Dormitory System",
+    "target": "Academy Daily Life",
+    "type": "related to",
+    "label": "Related to",
+    "description": "Dormitory life is part of a student's daily routine at the Academy.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
   }
 ]

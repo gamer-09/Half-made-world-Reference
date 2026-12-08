@@ -4411,4 +4411,7 @@ module.exports = [
   s("Ruby Divina", "Infinite Imperial Armory", "has skill", "Ruler Skill", "Infinite Imperial Armory is one of Ruby Divina's 14 Human Realm ruler skills."),
   s("Ruby Divina", "Touch of Ten Thousand Masters", "has skill", "Ruler Skill", "Touch of Ten Thousand Masters is one of Ruby Divina's 14 Human Realm ruler skills."),
   s("Ruby Divina", "Eternal Hollow: Cavern of Devouring", "has skill", "Ruler Skill", "Eternal Hollow: Cavern of Devouring is one of Ruby Divina's 14 Human Realm ruler skills."),
+  s("The Academy Dormitory System", "Elyndor Academy", "part of", "Part of", "The dormitory system is part of Elyndor Academy's student housing."),
+  s("The Academy Dormitory System", "The Academy Grounds", "located in", "Located in", "The 12 dormitory halls stand on the Academy grounds."),
+  s("The Academy Dormitory System", "Academy Daily Life", "related to", "Related to", "Dormitory life is part of a student's daily routine at the Academy."),
 ];

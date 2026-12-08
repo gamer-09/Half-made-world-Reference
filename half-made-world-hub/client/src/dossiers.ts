@@ -50,7 +50,12 @@ export const ACADEMY_DOSSIER: DossierDef = {
       key: 'student-life',
       label: 'Student Life',
       color: '#6b9bd1',
-      names: ['Academy Daily Life', 'Academy Instructors', 'Academy Examinations'],
+      names: [
+        'Academy Daily Life',
+        'The Academy Dormitory System',
+        'Academy Instructors',
+        'Academy Examinations',
+      ],
     },
     {
       key: 'education',
