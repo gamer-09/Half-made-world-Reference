@@ -38020,5 +38020,509 @@
     ],
     "createdAt": "2026-08-12T00:00:00.000Z",
     "updatedAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7253",
+    "category": "Locations",
+    "name": "Briar Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Briar Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7254",
+    "category": "Locations",
+    "name": "Cedar Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Cedar Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7255",
+    "category": "Locations",
+    "name": "Hawthorn Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Hawthorn Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7256",
+    "category": "Locations",
+    "name": "Willow Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Willow Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7257",
+    "category": "Locations",
+    "name": "Foxglove Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Foxglove Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7258",
+    "category": "Locations",
+    "name": "Redfern Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Redfern Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7259",
+    "category": "Locations",
+    "name": "Mistwood Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Mistwood Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7260",
+    "category": "Locations",
+    "name": "Thistledown Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Thistledown Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7261",
+    "category": "Locations",
+    "name": "Pinecrest Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Pinecrest Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7262",
+    "category": "Locations",
+    "name": "Maple Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Maple Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7263",
+    "category": "Locations",
+    "name": "Moonwake Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Moonwake Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7264",
+    "category": "Locations",
+    "name": "Dawnmere Hall",
+    "subtitle": "Dormitory hall at Elyndor Academy",
+    "description": "Dawnmere Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "fields": [
+      {
+        "label": "Subtype",
+        "value": "Dormitory Hall"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds (Human Realm)"
+      },
+      {
+        "label": "Capacity",
+        "value": "About 500 students"
+      },
+      {
+        "label": "Assignment",
+        "value": "Managed by the housing office; not race-based. Class-affinity or mixed hall by year; shared rooms standard, private rooms by rank/standing."
+      },
+      {
+        "label": "Supervision",
+        "value": "Resident wardens; protected by Academy Veyn wards."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      }
+    ],
+    "tags": [
+      "academy",
+      "dormitory",
+      "housing",
+      "location",
+      "student-life"
+    ],
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
   }
 ]

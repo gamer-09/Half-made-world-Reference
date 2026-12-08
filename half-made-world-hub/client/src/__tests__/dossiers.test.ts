@@ -24,10 +24,12 @@ describe('dossier definitions', () => {
 
   it('resolves the full Academy thread with entries in every section', () => {
     const resolved = resolveDossier(ACADEMY_DOSSIER, world);
-    expect(resolved.entries.length).toBe(32);
+    expect(resolved.entries.length).toBe(44);
     expect(resolved.sections.every((section) => section.entries.length > 0)).toBe(true);
     expect(resolved.entries.map((entry) => entry.name)).toContain('Elyndor Academy');
     expect(resolved.entries.map((entry) => entry.name)).toContain('The Academy Dormitory System');
+    expect(resolved.entries.map((entry) => entry.name)).toContain('Briar Hall');
+    expect(resolved.entries.map((entry) => entry.name)).toContain('Dawnmere Hall');
     expect(resolved.entries.map((entry) => entry.name)).toContain('The Academy Graduation Ceremony');
   });
 

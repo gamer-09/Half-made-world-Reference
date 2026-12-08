@@ -44811,5 +44811,245 @@
     "description": "Dormitory life is part of a student's daily routine at the Academy.",
     "createdAt": "2026-12-08T00:00:00.000Z",
     "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-briar-hall-1",
+    "source": "Briar Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Briar Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-briar-hall-2",
+    "source": "Briar Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Briar Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-cedar-hall-1",
+    "source": "Cedar Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Cedar Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-cedar-hall-2",
+    "source": "Cedar Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Cedar Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-hawthorn-hall-1",
+    "source": "Hawthorn Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Hawthorn Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-hawthorn-hall-2",
+    "source": "Hawthorn Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Hawthorn Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-willow-hall-1",
+    "source": "Willow Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Willow Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-willow-hall-2",
+    "source": "Willow Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Willow Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-foxglove-hall-1",
+    "source": "Foxglove Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Foxglove Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-foxglove-hall-2",
+    "source": "Foxglove Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Foxglove Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-redfern-hall-1",
+    "source": "Redfern Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Redfern Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-redfern-hall-2",
+    "source": "Redfern Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Redfern Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-mistwood-hall-1",
+    "source": "Mistwood Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Mistwood Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-mistwood-hall-2",
+    "source": "Mistwood Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Mistwood Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-thistledown-hall-1",
+    "source": "Thistledown Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Thistledown Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-thistledown-hall-2",
+    "source": "Thistledown Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Thistledown Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-pinecrest-hall-1",
+    "source": "Pinecrest Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Pinecrest Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-pinecrest-hall-2",
+    "source": "Pinecrest Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Pinecrest Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-maple-hall-1",
+    "source": "Maple Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Maple Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-maple-hall-2",
+    "source": "Maple Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Maple Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-moonwake-hall-1",
+    "source": "Moonwake Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Moonwake Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-moonwake-hall-2",
+    "source": "Moonwake Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Moonwake Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-dawnmere-hall-1",
+    "source": "Dawnmere Hall",
+    "target": "The Academy Dormitory System",
+    "type": "part of",
+    "label": "Part of",
+    "description": "Dawnmere Hall is one of the 12 halls in the Academy dormitory system.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-dormhall-dawnmere-hall-2",
+    "source": "Dawnmere Hall",
+    "target": "The Academy Grounds",
+    "type": "located in",
+    "label": "Located in",
+    "description": "Dawnmere Hall stands on the Elyndor Academy grounds.",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
   }
 ]
