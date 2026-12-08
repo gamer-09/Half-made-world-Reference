@@ -5,7 +5,7 @@ export interface StoryLinkType {
 }
 
 // ── Link type families ─────────────────────────────────────────────────
-// The archive has 280+ distinct link type strings. Instead of styling each
+// The archive has many distinct link type strings. Instead of styling each
 // one individually, types are grouped into families by MEANING. Any type not
 // listed here falls back to a deterministic color derived from its text, so
 // nothing renders as unstyled gray.

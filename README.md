@@ -90,8 +90,9 @@ Relationships persist in `server/data/relationships.json`.
 
 A **Story Web** page shows the *whole story* as one interactive map — every realm, location,
 monster, being, rank, item, artifact, character, and plot thread as a node, connected by **4387**
-colored, arrowed links like `located in`, `guards`, `rules`, `kills`, `sealed in`, `crafted by`, and
-`story of`. Character relationship links are merged in too.
+colored, arrowed links. Most are provenance `mentioned in` links (one entry's field names another);
+authored relations use specific types like `located in`, `guards`, `rules`, `kills`, `sealed in`,
+`crafted by`, and `story of`. Character relationship links are merged in too.
 
 - **Category chips** above the map toggle whole categories on/off (e.g. hide Classes to declutter).
 - **Drag** any node to rearrange; **hover** traces its connections; **click** a node opens its entry;
