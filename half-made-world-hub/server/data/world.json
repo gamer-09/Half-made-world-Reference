@@ -4732,7 +4732,7 @@
       },
       {
         "label": "Twilight Veyn",
-        "value": "In True Hybrid form his Holy Energy and Corrupted Veyn fuse into a single energy, Twilight Veyn — distinct from all other systems and carrying a faint null-trace. It lets him cast inside dead and null zones where no ordinary magic works (weaker in true null), from carried-in Veyn only. Polar Collapse uses it by splitting it back into its two poles."
+        "value": "In True Hybrid form his Holy Energy and Corrupted Veyn fuse into a single energy, Twilight Veyn — distinct from all other systems and carrying a faint null-trace. It lets him cast inside dead and null zones where no ordinary magic works (weaker in True Null), from carried-in Veyn only. Polar Collapse uses it by splitting it back into its two poles."
       }
     ],
     "tags": [
@@ -20391,7 +20391,7 @@
     "category": "Nature",
     "name": "Veyn Density Zones",
     "subtitle": "Where magic is strong and where it is weak",
-    "description": "Veyn density varies dramatically across the world, creating zones of magical strength and weakness.\n\nHigh-Density Zones: Areas where Veyn concentration is extremely high. These include the Ether Forest (especially the boundary), areas near the Sundering Altar, and regions close to the Hidden Realm portal. Fighters in high-density zones are significantly stronger — Mages can cast more powerful spells, Alchemists brew better potions, and healers work faster. The downside is Saturation Sickness for those who stay too long.\n\nLow-Density Zones: Areas where Veyn has been depleted or was never concentrated. The desert regions at the edges of the Human Realm, the deep ocean, and the void between realms are all low-density. Fighters here are weaker — spells cost more, healing is slower, and Veyn-based abilities function at reduced capacity.\n\nCorrupted Zones: Areas saturated with corrupted Veyn. The Umbrage Forest is the largest corrupted zone, but smaller pockets exist wherever demons have settled or Miasma Eruptions have occurred. Humans in corrupted zones risk Corruption Sickness; angels risk Vow destabilization.\n\nNull Zones: The rarest and most dangerous — areas where all Veyn has been completely drained. Only the Abyssal Wyrm’s breath creates true null zones. In a null zone, magic is canceled — no Veyn, no Holy Energy, no Corrupted Veyn, no Twilight Veyn can function. Ren is not magic (it draws from Vitality) and remains fully functional in both Veyn-Dead Zones and true null. Fighters who rely on magic are reduced to raw physical capabilities unless they have an exception. Only world-core material weapons (Shudon-grade metal) remain effective. There are two exceptions: a reversed Ossk focus (a null-breaker), which drains the null and reopens a small pocket where casting resumes from the Veyn a mage carried in, and an Angel-Demon hybrid, whose fused Twilight Veyn carries a faint null-trace of its own and can be cast even where ordinary magic cannot — weaker in true null than normal.",
+    "description": "Veyn density varies dramatically across the world, creating zones of magical strength and weakness.\n\nHigh-Density Zones: Areas where Veyn concentration is extremely high. These include the Ether Forest (especially the boundary), areas near the Sundering Altar, and regions close to the Hidden Realm portal. Fighters in high-density zones are significantly stronger — Mages can cast more powerful spells, Alchemists brew better potions, and healers work faster. The downside is Saturation Sickness for those who stay too long.\n\nLow-Density Zones: Areas where Veyn has been depleted or was never concentrated. The desert regions at the edges of the Human Realm, the deep ocean, and the void between realms are all low-density. Fighters here are weaker — spells cost more, healing is slower, and Veyn-based abilities function at reduced capacity.\n\nCorrupted Zones: Areas saturated with corrupted Veyn. The Umbrage Forest is the largest corrupted zone, but smaller pockets exist wherever demons have settled or Miasma Eruptions have occurred. Humans in corrupted zones risk Corruption Sickness; angels risk Vow destabilization.\n\nNull Zones: The rarest and most dangerous — areas where all Veyn has been completely drained. Only the Abyssal Wyrm’s breath creates True Null Zones. In a True Null Zone, magic is canceled — no Veyn, no Holy Energy, no Corrupted Veyn, no Twilight Veyn can function. Ren is not magic (it draws from Vitality) and remains fully functional in both Veyn-Dead Zones and True Null. Fighters who rely on magic are reduced to raw physical capabilities unless they have an exception. Only world-core material weapons (Shudon-grade metal) remain effective. There are two exceptions: a reversed Ossk focus (a null-breaker), which drains the null and reopens a small pocket where casting resumes from the Veyn a mage carried in, and an Angel-Demon hybrid, whose fused Twilight Veyn carries a faint null-trace of its own and can be cast even where ordinary magic cannot — weaker in True Null than normal.",
     "fields": [
       {
         "label": "High-Density Zones",
@@ -20407,7 +20407,7 @@
       },
       {
         "label": "Null Zones",
-        "value": "Abyssal Wyrm breath — all magic disabled, only raw physical capability remains; world-core material weapons still work. Two exceptions: a reversed Ossk focus (null-breaker) reopens a pocket for carried-Veyn casting, and a hybrid's fused Twilight Veyn carries a faint null-trace that lets an Angel-Demon hybrid cast where ordinary magic cannot (weaker in true null)."
+        "value": "Abyssal Wyrm breath — all magic disabled, only raw physical capability remains; world-core material weapons still work. Two exceptions: a reversed Ossk focus (null-breaker) reopens a pocket for carried-Veyn casting, and a hybrid's fused Twilight Veyn carries a faint null-trace that lets an Angel-Demon hybrid cast where ordinary magic cannot (weaker in True Null)."
       }
     ],
     "tags": [
@@ -24203,7 +24203,7 @@
     "category": "Nature",
     "name": "Veyn-Dead Zones",
     "subtitle": "",
-    "description": "Areas where ambient Veyn has been completely stripped away — leaving nothing for magic to draw on. They come in two kinds, and the difference matters to anyone who has to cross one. Permanent Dead Zones are the residue of massive Veyn expenditure (ancient battles, Sundering events, over-mining) or of the null that Void-born horrors leave behind — the Abyssal Wyrm’s null-breath, the Void Colossus’s breach, and the World Eater’s null, the dead note every rift carries. They do not heal on any human timescale. Temporary Dead Zones are the hush a mature Ossk Bloom spreads as it feeds: the land goes quiet around the hive, but the hush lifts once the rift is broken and its Harvester castes are killed — though a region that has suffered a broodfall may not recover for a generation. Either way the effect inside is the same: complete absence of magical phenomena, mundane physics dominating, a suffocating silence that Veyn-sensitive beings experience like deafness, and a slow die-off of Veyn-dependent creatures and plants. Dead Zones range from small patches (100 feet) to wastelands (50 miles); permanent zones reclaim roughly 1 mile of ground per century.",
+    "description": "Areas where ambient Veyn has been completely stripped away — leaving nothing for magic to draw on. They come in two kinds, and the difference matters to anyone who has to cross one. Permanent Veyn-Dead Zones are the residue of massive Veyn expenditure (ancient battles, Sundering events, over-mining) or of the null that Void-born horrors leave behind — the Abyssal Wyrm’s null-breath, the Void Colossus’s breach, and the World Eater’s null, the dead note every rift carries. They do not heal on any human timescale. Temporary Veyn-Dead Zones are the hush a mature Ossk Bloom spreads as it feeds: the land goes quiet around the hive, but the hush lifts once the rift is broken and its Harvester castes are killed — though a region that has suffered a broodfall may not recover for a generation. Either way the effect inside is the same: complete absence of magical phenomena, mundane physics dominating, a suffocating silence that Veyn-sensitive beings experience like deafness, and a slow die-off of Veyn-dependent creatures and plants. Veyn-Dead Zones range from small patches (100 feet) to wastelands (50 miles); permanent zones reclaim roughly 1 mile of ground per century.",
     "fields": [
       {
         "label": "Primary Cause",
@@ -24219,7 +24219,7 @@
       },
       {
         "label": "Usage",
-        "value": "Veyn-Dead Zones serve as anti-magic fields. Veyn users entering a Dead Zone lose their ability to draw on the land — there is no ambient Veyn to channel, so a caster can only spend what they carried in and cannot recover it until they leave. Ren fighters are fully functional in Dead Zones — Ren is not magic, it is drawn from Vitality, so dead zones (which cancel magic) do not affect it. This makes Dead Zones strategically important — they’re the only places where Ren fighters have an advantage over Veyn users. The one exception is a reversed Ossk focus (a null-breaker): the material drinks the Null Energy out of the air and reopens a pocket where ambient Veyn flows again, letting a mage cast inside the zone from the Veyn they brought. The pocket is a place to cast, not a supply — a caster still cannot refill, and once spent they must leave the hush."
+        "value": "Veyn-Dead Zones serve as anti-magic fields. Veyn users entering a Veyn-Dead Zone lose their ability to draw on the land — there is no ambient Veyn to channel, so a caster can only spend what they carried in and cannot recover it until they leave. Ren fighters are fully functional in Veyn-Dead Zones — Ren is not magic, it is drawn from Vitality, so Veyn-Dead Zones (which cancel magic) do not affect it. This makes Veyn-Dead Zones strategically important — they’re the only places where Ren fighters have an advantage over Veyn users. The one exception is a reversed Ossk focus (a null-breaker): the material drinks the Null Energy out of the air and reopens a pocket where ambient Veyn flows again, letting a mage cast inside the zone from the Veyn they brought. The pocket is a place to cast, not a supply — a caster still cannot refill, and once spent they must leave the hush."
       },
       {
         "label": "Effect on Veyn-Users",
@@ -24247,7 +24247,7 @@
       },
       {
         "label": "The One Exception",
-        "value": "A null-breaker — raw Ossk material reversed by an Enchanter — drains Null Energy from its surroundings and reopens ambient Veyn in a pocket. Pocket size and throughput scale with material quality and craft grade. This is the only known way to cast inside a dead zone"
+        "value": "A null-breaker — raw Ossk material reversed by an Enchanter — drains Null Energy from its surroundings and reopens ambient Veyn in a pocket. Pocket size and throughput scale with material quality and craft grade. This is the only known way to cast inside a Veyn-Dead Zone"
       },
       {
         "label": "Second Exception",
@@ -35553,7 +35553,7 @@
       },
       {
         "label": "Hybrid Exception",
-        "value": "Twilight Veyn — the fused energy of the Angel-Demon hybrid — carries a faint null-trace and can be cast where null strips ordinary magic away. It works in both dead zones and true null, though weaker in true null."
+        "value": "Twilight Veyn — the fused energy of the Angel-Demon hybrid — carries a faint null-trace and can be cast where null strips ordinary magic away. It works in both Veyn-Dead Zones and True Null, though weaker in True Null."
       }
     ],
     "tags": [
@@ -38715,6 +38715,35 @@
       {
         "label": "Lore Connections",
         "value": "The Sundering Storms, The Sundering, Aelthar, The Seers Order, The Sundering Barrier Points"
+      }
+    ]
+  },
+  {
+    "id": "seed-7270",
+    "name": "True Null Zones",
+    "subtitle": "Total null where all magic is canceled",
+    "category": "Nature",
+    "description": "True Null Zones are the rarest and most dangerous null zones — areas where all Veyn has been completely drained and magic is canceled. Only the Abyssal Wyrm's breath creates True Null Zones. In a True Null Zone, no Veyn, no Holy Energy, no Corrupted Veyn, and no Twilight Veyn can function as ordinary magic does. Ren is not magic (it draws from Vitality) and remains fully functional in both Veyn-Dead Zones and True Null. Only world-core material weapons (Shudon-grade metal) remain effective as magical-grade weapons. There are two narrow exceptions: a reversed Ossk focus (a null-breaker) can drain null and reopen a small pocket for carried-Veyn casting, and an Angel-Demon hybrid's fused Twilight Veyn carries a faint null-trace that can still function in True Null, though weaker than normal.",
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Null zone (environmental hazard)"
+      },
+      {
+        "label": "Cause",
+        "value": "Only the Abyssal Wyrm's breath creates True Null Zones."
+      },
+      {
+        "label": "Effect",
+        "value": "All magic is canceled — no Veyn, no Holy Energy, no Corrupted Veyn, no Twilight Veyn can function normally. Fighters who rely on magic are reduced to raw physical capability unless they have an exception."
+      },
+      {
+        "label": "Exceptions",
+        "value": "Ren remains fully functional (not magic; drawn from Vitality). World-core material weapons (Shudon-grade metal) remain effective. A reversed Ossk focus (null-breaker) can reopen a pocket for carried-Veyn casting. An Angel-Demon hybrid's fused Twilight Veyn can still function in True Null, but weaker than normal."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "Veyn Density Zones, Veyn-Dead Zones, Abyssal Wyrm, Null Energy, Twilight Veyn, Ren, Hollowlight, Shudon, World Eater"
       }
     ]
   }

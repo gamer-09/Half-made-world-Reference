@@ -45331,5 +45331,77 @@
     "type": "related to",
     "note": "Echo Storms occur near Aelthar ruins and can carry residual Aelthar memories",
     "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5115",
+    "source": "True Null Zones",
+    "target": "Veyn Density Zones",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.504Z"
+  },
+  {
+    "id": "link-gen-5116",
+    "source": "True Null Zones",
+    "target": "Veyn-Dead Zones",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.520Z"
+  },
+  {
+    "id": "link-gen-5117",
+    "source": "True Null Zones",
+    "target": "Abyssal Wyrm",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.520Z"
+  },
+  {
+    "id": "link-gen-5118",
+    "source": "True Null Zones",
+    "target": "Null Energy",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.521Z"
+  },
+  {
+    "id": "link-gen-5119",
+    "source": "True Null Zones",
+    "target": "Twilight Veyn",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.521Z"
+  },
+  {
+    "id": "link-gen-5120",
+    "source": "True Null Zones",
+    "target": "Ren",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.522Z"
+  },
+  {
+    "id": "link-gen-5121",
+    "source": "True Null Zones",
+    "target": "Hollowlight",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.522Z"
+  },
+  {
+    "id": "link-gen-5122",
+    "source": "True Null Zones",
+    "target": "Shudon",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.523Z"
+  },
+  {
+    "id": "link-gen-5123",
+    "source": "True Null Zones",
+    "target": "World Eater",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:43:03.523Z"
   }
 ]

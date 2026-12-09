@@ -4473,4 +4473,13 @@ module.exports = [
   s("Echo Storms", "The Seer's Order", "mentioned in", undefined, undefined),
   s("Echo Storms", "The Sundering Barrier Points", "mentioned in", undefined, undefined),
   s("Echo Storms", "Aelthar", "related to", undefined, undefined),
+  s("True Null Zones", "Veyn Density Zones", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Veyn-Dead Zones", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Abyssal Wyrm", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Null Energy", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Twilight Veyn", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Ren", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Hollowlight", "mentioned in", undefined, undefined),
+  s("True Null Zones", "Shudon", "mentioned in", undefined, undefined),
+  s("True Null Zones", "World Eater", "mentioned in", undefined, undefined),
 ];
