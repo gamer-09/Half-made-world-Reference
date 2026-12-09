@@ -38604,7 +38604,16 @@
         "label": "Lore Connections",
         "value": "Trade Routes, Realm Travel Methods, Road Network & Infrastructure, Lodging & Rest Stops, The Resting Stone Inn Chain, World Map, Human Realm, Angel Realm, Common Altar"
       }
-    ]
+    ],
+    "tags": [
+      "travel",
+      "road",
+      "trade-route",
+      "human-realm",
+      "angel-realm"
+    ],
+    "createdAt": "2026-12-09T13:53:37.928Z",
+    "updatedAt": "2026-12-09T13:53:37.928Z"
   },
   {
     "id": "seed-7266",
@@ -38629,7 +38638,16 @@
         "label": "Lore Connections",
         "value": "The Human Crown Succession, The Broken Crown Rebellion, The Human Realm Trade Embargo System, The Human Realm Emergency Council, Merchants & Trading Houses, The Human Crown Intelligence Service, Major Historical Events, Human Realm"
       }
-    ]
+    ],
+    "tags": [
+      "human-realm",
+      "politics",
+      "council",
+      "crown",
+      "governance"
+    ],
+    "createdAt": "2026-12-09T13:53:37.928Z",
+    "updatedAt": "2026-12-09T13:53:37.928Z"
   },
   {
     "id": "seed-7267",
@@ -38662,7 +38680,16 @@
         "label": "Lore Connections",
         "value": "The Academy Grounds, The Academy Library Access Tiers, The Academy Library Crypt, The Academy Library Reading Rooms, The Academy Veyn Library Catalog, The Human Realm Library Network, The Human Realm Capital City, Human Written Knowledge System, Elyndor Academy, The Academy Faculty Council, The Human Realm Academy Open Day"
       }
-    ]
+    ],
+    "tags": [
+      "academy",
+      "archive",
+      "library",
+      "knowledge",
+      "human-realm"
+    ],
+    "createdAt": "2026-12-09T13:53:37.928Z",
+    "updatedAt": "2026-12-09T13:53:37.928Z"
   },
   {
     "id": "seed-7268",
@@ -38687,7 +38714,16 @@
         "label": "Lore Connections",
         "value": "Marketplace & Trade, The Human Realm Capital City, Trade Routes, Economy, Human Realm"
       }
-    ]
+    ],
+    "tags": [
+      "economy",
+      "market",
+      "trade",
+      "human-realm",
+      "capital"
+    ],
+    "createdAt": "2026-12-09T13:53:37.928Z",
+    "updatedAt": "2026-12-09T13:53:37.928Z"
   },
   {
     "id": "seed-7269",
@@ -38716,7 +38752,16 @@
         "label": "Lore Connections",
         "value": "The Sundering Storms, The Sundering, Aelthar, The Seers Order, The Sundering Barrier Points"
       }
-    ]
+    ],
+    "tags": [
+      "nature",
+      "sundering",
+      "storm",
+      "aelthar",
+      "phenomenon"
+    ],
+    "createdAt": "2026-12-09T13:53:37.928Z",
+    "updatedAt": "2026-12-09T13:53:37.928Z"
   },
   {
     "id": "seed-7270",
@@ -38745,6 +38790,15 @@
         "label": "Lore Connections",
         "value": "Veyn Density Zones, Veyn-Dead Zones, Abyssal Wyrm, Null Energy, Twilight Veyn, Ren, Hollowlight, Shudon, World Eater"
       }
-    ]
+    ],
+    "tags": [
+      "nature",
+      "null-zone",
+      "veyn",
+      "hazard",
+      "abyssal-wyrm"
+    ],
+    "createdAt": "2026-12-09T13:53:37.928Z",
+    "updatedAt": "2026-12-09T13:53:37.928Z"
   }
 ]

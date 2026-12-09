@@ -15896,7 +15896,7 @@ module.exports = [
       { label: "Infrastructure", value: "Wide, paved, and patrolled. Waystones mark each mile. Resting Stone inns operate along the road." },
       { label: "Lore Connections", value: "Trade Routes, Realm Travel Methods, Road Network & Infrastructure, Lodging & Rest Stops, The Resting Stone Inn Chain, World Map, Human Realm, Angel Realm, Common Altar" },
     ],
-    [],
+    ["travel", "road", "trade-route", "human-realm", "angel-realm"],
   ),
 
   // ============================================================ ORGANIZATIONS
@@ -15911,7 +15911,7 @@ module.exports = [
       { label: "Composition", value: "Includes non-military representatives; reformed after the Broken Crown Rebellion. Trading House leaders hold political influence in its sphere." },
       { label: "Lore Connections", value: "The Human Crown Succession, The Broken Crown Rebellion, The Human Realm Trade Embargo System, The Human Realm Emergency Council, Merchants & Trading Houses, The Human Crown Intelligence Service, Major Historical Events, Human Realm" },
     ],
-    [],
+    ["human-realm", "politics", "council", "crown", "governance"],
   ),
 
   // ============================================================ ACADEMY
@@ -15928,7 +15928,7 @@ module.exports = [
       { label: "Preservation", value: "Veyn-resistant ink, fireproof physical copies, and Academy Mirror Network backups." },
       { label: "Lore Connections", value: "The Academy Grounds, The Academy Library Access Tiers, The Academy Library Crypt, The Academy Library Reading Rooms, The Academy Veyn Library Catalog, The Human Realm Library Network, The Human Realm Capital City, Human Written Knowledge System, Elyndor Academy, The Academy Faculty Council, The Human Realm Academy Open Day" },
     ],
-    [],
+    ["academy", "archive", "library", "knowledge", "human-realm"],
   ),
 
   // ============================================================ ECONOMY
@@ -15943,7 +15943,7 @@ module.exports = [
       { label: "Role", value: "Largest marketplace in the Human Realm; goods from all three realms converge. Merchants sell everything from food to enchantments." },
       { label: "Lore Connections", value: "Marketplace & Trade, The Human Realm Capital City, Trade Routes, Economy, Human Realm" },
     ],
-    [],
+    ["economy", "market", "trade", "human-realm", "capital"],
   ),
 
   // ============================================================ NATURE
@@ -15959,7 +15959,7 @@ module.exports = [
       { label: "Effect", value: "Some contain residual Aelthar memories — fragmentary, often misleading visions experienced by Veyn-sensitive individuals." },
       { label: "Lore Connections", value: "The Sundering Storms, The Sundering, Aelthar, The Seers Order, The Sundering Barrier Points" },
     ],
-    [],
+    ["nature", "sundering", "storm", "aelthar", "phenomenon"],
   ),
   e(
     "Nature",
@@ -15973,6 +15973,6 @@ module.exports = [
       { label: "Exceptions", value: "Ren remains fully functional (not magic; drawn from Vitality). World-core material weapons (Shudon-grade metal) remain effective. A reversed Ossk focus (null-breaker) can reopen a pocket for carried-Veyn casting. An Angel-Demon hybrid's fused Twilight Veyn can still function in True Null, but weaker than normal." },
       { label: "Lore Connections", value: "Veyn Density Zones, Veyn-Dead Zones, Abyssal Wyrm, Null Energy, Twilight Veyn, Ren, Hollowlight, Shudon, World Eater" },
     ],
-    [],
+    ["nature", "null-zone", "veyn", "hazard", "abyssal-wyrm"],
   ),
 ];
