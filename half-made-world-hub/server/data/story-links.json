@@ -45051,5 +45051,285 @@
     "description": "Dawnmere Hall stands on the Elyndor Academy grounds.",
     "createdAt": "2026-12-08T00:00:00.000Z",
     "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "link-gen-5079",
+    "source": "Sunward Road",
+    "target": "Trade Routes",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.037Z"
+  },
+  {
+    "id": "link-gen-5080",
+    "source": "Sunward Road",
+    "target": "Realm Travel Methods",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5081",
+    "source": "Sunward Road",
+    "target": "Road Network & Infrastructure",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5082",
+    "source": "Sunward Road",
+    "target": "Lodging & Rest Stops",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5083",
+    "source": "Sunward Road",
+    "target": "The Resting Stone Inn Chain",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5084",
+    "source": "Sunward Road",
+    "target": "World Map",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5085",
+    "source": "Sunward Road",
+    "target": "Human Realm",
+    "type": "related to",
+    "note": "Primary Human-side terminus context",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5086",
+    "source": "Sunward Road",
+    "target": "Angel Realm",
+    "type": "related to",
+    "note": "Primary Angel-side terminus context",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5087",
+    "source": "Sunward Road",
+    "target": "The Sundering Altar",
+    "type": "passes through",
+    "note": "Route passes through the neutral temple district where the Common Altar sits (The Sundering Altar entry).",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5088",
+    "source": "Crown Advisory Council",
+    "target": "The Human Crown Succession",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5089",
+    "source": "Crown Advisory Council",
+    "target": "The Broken Crown Rebellion",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5090",
+    "source": "Crown Advisory Council",
+    "target": "The Human Realm Trade Embargo System",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5091",
+    "source": "Crown Advisory Council",
+    "target": "The Human Realm Emergency Council",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5092",
+    "source": "Crown Advisory Council",
+    "target": "Merchants & Trading Houses",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5093",
+    "source": "Crown Advisory Council",
+    "target": "The Human Crown Intelligence Service",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5094",
+    "source": "Crown Advisory Council",
+    "target": "Major Historical Events",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5095",
+    "source": "The Great Archive",
+    "target": "The Academy Grounds",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5096",
+    "source": "The Great Archive",
+    "target": "The Academy Library Access Tiers",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5097",
+    "source": "The Great Archive",
+    "target": "The Academy Library Crypt",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5098",
+    "source": "The Great Archive",
+    "target": "The Academy Library Reading Rooms",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5099",
+    "source": "The Great Archive",
+    "target": "The Academy Veyn Library Catalog",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5100",
+    "source": "The Great Archive",
+    "target": "The Human Realm Library Network",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5101",
+    "source": "The Great Archive",
+    "target": "The Human Realm Capital City",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.042Z"
+  },
+  {
+    "id": "link-gen-5102",
+    "source": "The Great Archive",
+    "target": "Human Written Knowledge System",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5103",
+    "source": "The Great Archive",
+    "target": "Elyndor Academy",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5104",
+    "source": "The Great Archive",
+    "target": "The Academy Faculty Council",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5105",
+    "source": "The Great Archive",
+    "target": "The Human Realm Academy Open Day",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5106",
+    "source": "The Great Archive",
+    "target": "Academy Mirror Network",
+    "type": "related to",
+    "note": "Archive preservation uses Academy Mirror Network backups",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5107",
+    "source": "Sunwell Market",
+    "target": "Marketplace & Trade",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5108",
+    "source": "Sunwell Market",
+    "target": "The Human Realm Capital City",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5109",
+    "source": "Sunwell Market",
+    "target": "Trade Routes",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5110",
+    "source": "Echo Storms",
+    "target": "The Sundering Storms",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5112",
+    "source": "Echo Storms",
+    "target": "The Seer's Order",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5113",
+    "source": "Echo Storms",
+    "target": "The Sundering Barrier Points",
+    "type": "mentioned in",
+    "note": "Linked via Lore Connections field",
+    "createdAt": "2026-12-09T13:29:21.043Z"
+  },
+  {
+    "id": "link-gen-5114",
+    "source": "Echo Storms",
+    "target": "Aelthar",
+    "type": "related to",
+    "note": "Echo Storms occur near Aelthar ruins and can carry residual Aelthar memories",
+    "createdAt": "2026-12-09T13:29:21.043Z"
   }
 ]

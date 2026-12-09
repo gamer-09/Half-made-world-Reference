@@ -997,7 +997,7 @@
     "category": "Monsters",
     "name": "Abyssal Wyrm",
     "subtitle": "Ancient realm-devouring entity sealed beneath the world",
-    "description": "A creature so old it predates the division of the three realms — an entity that feeds on Veyn at a catastrophic scale, draining entire regions of ambient magic until the land itself begins to die. It was sealed beneath the world's crust by the Aelthar in the last days of their age, locked in a cage of world-core Veyn that has been slowly weakening for millennia. The Abyssal Wyrm's body is serpentine, miles long, with segments of armored hide that each resemble a different landscape — one segment looks like cracked earth, another like frozen tundra, another like molten rock — as though it has absorbed the essence of every territory it has devoured. Its breath does not burn or freeze; it nullifies all Veyn in its path, creating zones of absolute magic silence where no spell, no enchantment, and no aura can function. Anything caught in this zone is reduced to the physical equivalent of a newborn — no magical defenses, no enhanced strength, no healing. It can only be harmed by weapons forged from world-core material (Shudon-grade metal) or by attacks that channel Veyn directly from the world core. The seal is weakening. When it breaks, the Wyrm will surface, and the resulting Veyn drain will create a dead zone the size of a kingdom.",
+    "description": "A creature so old it predates the division of the three realms — an entity that feeds on Veyn at a catastrophic scale, draining entire regions of ambient magic until the land itself begins to die. It was sealed beneath the world's crust by the Aelthar in the last days of their age, locked in a cage of world-core Veyn that has been slowly weakening for millennia. The Abyssal Wyrm's body is serpentine, miles long, with segments of armored hide that each resemble a different landscape — one segment looks like cracked earth, another like frozen tundra, another like molten rock — as though it has absorbed the essence of every territory it has devoured. Its breath does not burn or freeze; it nullifies all Veyn in its path, creating zones of absolute magic silence where no spell, no enchantment, and no aura can function. Anything caught in this zone is reduced to the physical equivalent of a newborn — no magical defenses, no enhanced strength, no healing. It can only be harmed by weapons forged from world-core material (Shudon-grade metal) or by attacks that channel Veyn directly from the world core. The seal is weakening. When it breaks, the Wyrm will surface, and the resulting Veyn drain will create a Veyn-Dead Zone the size of a kingdom.",
     "fields": [
       {
         "label": "Location",
@@ -2533,7 +2533,7 @@
       },
       {
         "label": "Dead/Null Zones",
-        "value": "Ren is not magic — it is drawn from a person’s own Vitality. Null and dead zones cancel magic, not Vitality; therefore Ren remains fully usable in Veyn-Dead Zones and True Null Zones. No ambient source is needed."
+        "value": "Ren is not magic — it is drawn from a person's own Vitality. Null zones and Veyn-Dead Zones cancel magic, not Vitality; therefore Ren remains fully usable in Veyn-Dead Zones and True Null Zones. No ambient source is needed."
       }
     ],
     "tags": [
@@ -4765,7 +4765,7 @@
       },
       {
         "label": "Backlash",
-        "value": "His broken fusion bleeds out around him as a cracked null-trace: while he is active, Veyn within his radius gutters and dies, a small dead zone walking on two legs. Because his body holds no true Veyn of its own, he can sustain the effect for a time — but the longer he holds it, the faster he collapses, and when it releases he suffers a seizure of tearing, uncontrolled power that can break his body from the inside out. It is agonizing, it is barely aimable, and every use brings the next one sooner."
+        "value": "His broken fusion bleeds out around him as a cracked null-trace: while he is active, Veyn within his radius gutters and dies, a small Veyn-Dead Zone walking on two legs. Because his body holds no true Veyn of its own, he can sustain the effect for a time — but the longer he holds it, the faster he collapses, and when it releases he suffers a seizure of tearing, uncontrolled power that can break his body from the inside out. It is agonizing, it is barely aimable, and every use brings the next one sooner."
       },
       {
         "label": "What He Wants",
@@ -8312,7 +8312,7 @@
       },
       {
         "label": "Why a Hybrid",
-        "value": "A hybrid is the only power that can cast where Veyn dies. Its Twilight Veyn works inside the hush of a dead zone, so a controllable hybrid would make Dark Moon the one power that stays fighting as the rifts spread — the monopoly on survival, secured in flesh rather than bought from the black market. Second, a hybrid able to meet Jaiden Marlock on equal footing is a weapon no rival realm could answer: a rival-proof counter to the born hybrid the project was never able to acquire."
+        "value": "A hybrid is the only power that can cast where Veyn dies. Its Twilight Veyn works inside the hush of a Veyn-Dead Zone, so a controllable hybrid would make Dark Moon the one power that stays fighting as the rifts spread — the monopoly on survival, secured in flesh rather than bought from the black market. Second, a hybrid able to meet Jaiden Marlock on equal footing is a weapon no rival realm could answer: a rival-proof counter to the born hybrid the project was never able to acquire."
       },
       {
         "label": "How Wener Knew",
@@ -8344,7 +8344,7 @@
     "category": "Clan",
     "name": "Dark Moon",
     "subtitle": "Hidden and Dangerous group of people",
-    "description": "Dark Moon is a covert organization founded and once led by Wener Leger, a Fallen Angel who was cast out of the Angel Realm for breaking his Vow. It is not a revolution, not a resistance, and not a rebellion — it is an instrument of domination, built with the patience of someone who has spent centuries learning exactly how power works and exactly how to take it.\n\nThat was its first life. Dark Moon is no longer Wener Leger's. Its own experiment — the Second Hybrid Project, and its only survivor, Vasric Kaine — escaped, overthrew the man who made it, and took the organization for himself. Wener is kept alive for his network and his century of planning, and now answers to the creation he could not control. Everything below describes how Dark Moon was built and how it was meant to work; read it as the machine Vasric seized, not the one Wener still commands.\n\nDark Moon's goal is total control of the Realms — not to liberate the oppressed, not to reform the broken systems, but to replace every ruler with someone who answers to Wener Leger. The organization operates in the shadows, recruiting the discarded, the disgraced, and the desperate, turning their grievances into weapons and their ambition into fuel. Every member believes they are working toward their own liberation. None of them realize they are building a cage.\n\nBut the rifts changed the shape of the prize. The organization no longer needs to seize a throne to rule — it needs only to be the one power that can answer the catastrophe. Every dead zone the Ossk leave behind, every hush that swallows a valley, is a place the realms cannot fight in and cannot heal. Dark Moon intends to own the cure. It corners the trade in reversed Ossk material — the null-breakers that are the only way to cast inside a dead zone — and the hush-wards and anchors that hold a wound shut, so that when the hush spreads, the realms must come to Dark Moon to keep fighting. The endgame is no longer a puppet on every throne; it is a monopoly on survival. Its rulers do not want to be the tyrants the world resents. They want to be the indispensable hand the world cannot do without — the one who sells the light back into a world gone dark.\n\n---\n\n## ORGANIZATION STRUCTURE\n\nDark Moon is organized in concentric circles, each layer knowing only what it needs to:\n\n### The Inner Circle (3 members)\nOnly three people know the full scope of Dark Moon's plan. They meet in person once a year, in a location that changes each time. Communication between meetings is conducted through encrypted Ren-signals — messages encoded in the flow of Ren energy, undetectable by Veyn-based surveillance.\n\n• **Wener Leger (The Architect)** — Founder — now a figurehead and pawn. Former Aetherblade Lord Angel, now Fallen Angel. A Grade, Mid stage. Bladesinger class. He hides behind a swordsmanship teacher's post at Elyndor Academy, using the Academy's neutrality as cover. He is patient, methodical, and ruthless — not cruel for cruelty's sake, but willing to do whatever is necessary. He built the world as a machine with broken parts and meant to rebuild it with himself as the operator. Then his own experiment, Vasric Kaine, took the machine from him: Wener is kept alive for his network and his century of planning, and has answered to Vasric for over a year. He tells himself he is waiting for the right moment. There has been no right moment.\n\n• **Licent Varak (The Insider)** — Second right-hand man to Tera Morage, the Mordrach of the Demon Realm. Bloodward rank, Dregs race. He joined Dark Moon not out of ideology but out of raw ambition: he wants to kill Tera Morage and seize the Mordrach's throne. Wener offered him the resources and intelligence to do it; Licent offered Dark Moon a seat at the most powerful table in the Demon Realm. Their relationship is transactional — Wener uses Licent's position to spy on and destabilize the Demon Realm, while Licent uses Wener's network to build his own power base. Neither trusts the other. Both know the arrangement is temporary.\n\n• **Sevra Ashveil (The Financier)** — A former human Broker who was stripped of her certification after she was caught laundering money for a demon trade network. She now manages Dark Moon's finances: front companies, hidden accounts, trade routes that move supplies, weapons, and intelligence across realm borders. She is quiet, precise, and invisible — the kind of person who can move a fortune without anyone noticing. She does not care about domination or liberation; she cares about balance sheets. Dark Moon pays well, and she is very good at her job.\n\n### The Outer Circle (12–15 members)\nThe operatives who carry out Dark Moon's missions. Each was recruited individually by Wener or by a trusted inner-circle member. They know Dark Moon exists, they know Wener is the leader, and they know the goal is \"change.\" They do not know the full plan. They are given specific tasks — gather intelligence, sabotage a ward, transport a package, eliminate a target — and they complete them. Most believe they are part of a liberation movement. Some suspect they are not. None of them leave. \n\nKey operatives include:\n\n• **Drenick Voss** — A Fallen Angel who was cast out for refusing to fight in the Angel Civil War. He is Wener's most trusted field agent, the one who handles the jobs that require precision and discretion. He is not a fighter — he is a spy, a saboteur, and a poisoner. He has no aura (it faded when he fell), which makes him invisible to Veyn-based detection. He has infiltrated the Angel Realm's border patrols three times without being caught.\n\n• **Mara Kesh** — A Scourge-rank demon who was banished from the Demon Realm for challenging a Bloodward general and losing. She is the muscle of the Outer Circle — the person Wener sends when a target needs to be killed quietly. She fights with raw demonic strength, no class skills, no Veyn techniques, just violence. She is loyal to Wener because Wener gave her purpose after her banishment. She does not ask questions.\n\n• **Fen Halloway** — A human information broker who was ruined by the Broker's Guild after he sold classified intelligence to a demon trade network. He now runs Dark Moon's intelligence network — a web of informants, bribed officials, and intercepted communications across all three realms. He knows more about the world's secrets than anyone alive, and he sells that knowledge to whoever pays. Dark Moon pays the most.\n\n• **Ashara Dune** — A Pallantine elf who was exiled from the Arubian Forest for practicing forbidden Veyn techniques — specifically, attempts to communicate with the Shudon. She is Dark Moon's researcher, the one who studies Aelthar artifacts, translates ancient texts, and experiments with Veyn manipulation. She believes Dark Moon is a scholarly organization dedicated to recovering lost knowledge. She is wrong.\n\n### The Shadow Network (50–100 people)\nThe outermost layer: informants, sympathizers, and unwitting assets who provide Dark Moon with services — safe houses, forged documents, transportation, alibis. Most of them do not know they are working for Dark Moon. They know they are helping a \"concerned citizen\" or a \"trade association\" or a \"scholarly society.\" Dark Moon's fronts are carefully constructed to look like ordinary organizations. The Safe Harbor Alliance (a humanitarian group), the Midnight Archive (a historical preservation society), and the Open Road Collective (a trade guild) are all Dark Moon fronts.\n\n---\n\n## THE PLAN (Seven Stages)\n\nWener Leger's plan to seize control of the Realms is not a single dramatic coup. It is a seven-stage process designed to weaken every existing power structure simultaneously, then fill the vacuum with Dark Moon's people. The plan has been in motion for over a century — and, as of the Second Hybrid Project's collapse, it is no longer Wener's to aim. Vasric Kaine inherited the machine half-built: Stages 1–5 are Wener's work, still running on momentum and now pointed at a new purpose, while Stages 6–7 have changed hands entirely.\n\n**Stage 1: Infiltrate (Complete)**\nDark Moon agents have infiltrated key positions across all three realms: border patrols, trade guilds, military commands, and the Broker's Guild. Licent Varak's position as Tera Morage's second right-hand is the crown jewel — it gives Dark Moon direct access to the Demon Realm's military intelligence.\n\n**Stage 2: Destabilize (In Progress)**\nDark Moon has been quietly destabilizing cross-realm relations: planting evidence of angel-demon border violations, intercepting diplomatic communications, and sabotaging trade agreements. The goal is to make every realm distrust every other realm, reducing the likelihood of alliances when the turning arrives.\n\n**Stage 3: Acquire the Hybrid (In Progress)**\nWener's primary objective regarding Jaiden Marlock is not to kill him but to control him. Dark Moon has spent years positioning Wener as Jaiden's mentor and trusted advisor. The goal is to be the voice in Jaiden's ear when the turning arrives — to influence his choice toward a \"seam\" that Dark Moon controls. If control is not possible, the secondary objective is to capture Jaiden and extract his hybrid Veyn for use in Dark Moon's own rituals.\n\n**Stage 4: Seize the Altar (Planned)**\nThe Academy Sundering Altar is the most powerful Veyn amplifier in the world. Dark Moon plans to seize it during the turning, using the chaos as cover. With the Altar under their control, they can amplify Jaiden's Veyn (if they capture him) or conduct their own mass-awakening ritual (if they don't). Either outcome strengthens Dark Moon's position.\n\n**Stage 5: Control the Turning (Planned)**\nDuring the Fourth Turning, Dark Moon intends to manipulate events so that the outcome benefits them. If Jaiden chooses the seam, Dark Moon stitches it. If Jaiden chooses the silence, Dark Moon fills the void. If Jaiden refuses to choose, Dark Moon forces the issue. Every contingency has been planned.\n\n**Stage 6: Own the Recovery (Post-Turning)**\nAfter the turning, the realms will be weakened — damaged by the World Eater's surge, the Abyssal Wyrm's breach, the Void Colossus's appearance, and the rifts the turning throws open. Rather than simply seat puppets on the thrones, Dark Moon moves to control what the ruin requires: it corners the supply of reversed Ossk material and the null-breaker craft, the only things that let the realms keep fighting as the hush spreads. Where a realm cannot cast, it must buy the cure from Dark Moon. Licent Varak's bid for the Demon Realm, a weakened Serapharch, a human ruler under Dark Moon's thumb — all become secondary to the real hold: whoever owns the null-breakers owns the war against the rifts.\n\n**Stage 7: Consolidate — The Indispensable Hand (Endgame)**\nWith the recovery in Dark Moon's hands and the turning resolved on its terms, its ruler does not crown himself. The organization becomes the invisible hand every ruler must reach for — the one who sells the light back into a world gone dark. The world will not know it has been conquered. It will believe it has been saved — and it will pay Dark Moon, realm by realm, for the privilege. This was Wener's endgame for a century. It is now Vasric's: the same monopoly, turned toward funding the hunt for the born hybrid rather than a puppet throne.\n\n---\n\n## DARK MOON AND THE RIFTS\n\nThe rift surges are the best thing that ever happened to Wener Leger — and he does not intend to leave them to chance. Every tear that opens, every Seeding that takes a field and every Bloom that empties a valley of Veyn, does his recruiting for him: people who watched the Ossk take their town are people who have stopped believing the realms can protect them. That is the exact soil in which Dark Moon plants itself, and so Dark Moon does not wait for the rifts. It makes them.\n\nDark Moon does not employ Soulgrubs or Grubsworn. Such void-bonding is abhorrent to Fallen Angels (including Wener) and incompatible with angelic Veyn; demons, in turn, view Soulgrubs as parasites, not demons, making any such alliance impractical. Their corruption is not of Veyn but of the void itself, the same nothingness that produced the Void Colossus, and it does not sit right against the things the world built to wall that void out. A Grubsworn agent sent to a half-sealed tear can hollow the seal from within until it slides open again; one sent to a Concord anchor-line can quiet the hush-wards that keep a wound shut. The Concord — which records every failure by name — can prove nothing, because the agents it sends to investigate do not come back willing to talk.\n\nThe rest is leverage. A reopened rift breeds the desperation Dark Moon recruits from; a Concord hall that keeps losing its best hands must lean on the only people still willing to go into a Bloom, and those people increasingly answer to Wener. Dark Moon’s fronts move Ossk material — hush-chitin, nerve-thread, seed-cores, Harvester glands — through black-market channels the guild cannot trace, and its informants trade in rift positions and commission schedules the Concord thinks are secret. But the real prize is the reversed material — the null-breakers that let a party still cast in a hush. Dark Moon corners the black market for reversed foci and the Enchanter craft that makes them, so that as the dead zones spread it can sell the only way to fight inside them. It controls both ends of the trade: it helps open rifts, and it profits from the only cures.\n\nWener has no plan to seal a rift, and no illusion that the World Eater could ever be bargained with — it is the one enemy with no ego to exploit and no ruler to replace. But that is not the point. He wants the world frightened, divided, and hollowed out enough to reach for whoever offers order. He intends to be the one holding it when it does, and he is content to let the rifts do the digging.\n\n## RECRUITMENT\n\nDark Moon recruits through three primary methods:\n\n**1. Exploiting Grievances**\nEvery member of Dark Moon has been wronged by the existing order. Fallen angels were cast out for breaking Vows. Banished demons were exiled for losing power struggles. Ruined humans were destroyed by institutions that were supposed to protect them. Wener does not create grievances — he finds them. He identifies people who have been chewed up by the world's systems and offers them something no one else will: acknowledgment. \"You were not wrong. The system was wrong. And I can prove it.\"\n\nThis is Dark Moon's most effective recruitment tool, and it is effective because it is partly true. The world's systems ARE broken. The Vow system IS unforgiving. The Demon Realm IS brutal. The Broker's Guild IS corrupt. Wener tells people the truth — and then, once they trust him, he bends that truth toward his own purposes.\n\n**2. Trading Favors**\nDark Moon operates on a debt economy. Wener does not ask people to join; he helps them first, then calls in the favor. He provides safe houses for fleeing exiles, intelligence for people seeking revenge, and resources for those who have nothing. By the time he asks for something in return, the person owes him everything. Most of them do not realize the favor was engineered — that Wener created the problem he solved.\n\n**3. Blackmail and Leverage**\nFor the Outer Circle and the Shadow Network, Dark Moon sometimes uses coercion. Fen Halloway's intelligence network identifies people with secrets — affairs, debts, crimes, loyalties they should not have. Dark Moon leverages those secrets to ensure compliance. This is Wener's least preferred method (it creates resentment and increases the risk of exposure) but he uses it when necessary.\n\n---\n\n## RELATIONSHIP WITH LICENT VARAK\n\nThe relationship between Wener Leger and Licent Varak is the most volatile element in Dark Moon's structure — and the one Wener understands best.\n\n**How They Met**\nWener identified Licent as a potential asset over a decade ago, when Licent was still a Scourge-rank demon climbing the ranks of the Demon Army. Licent's hatred of Lisa was well-known — he was constantly scheming against her, constantly looking for leverage. Wener approached him through a Dark Moon intermediary (Fen Halloway, operating under a false identity) and offered him information: the location of a secret meeting between Lisa and Ordium. Licent used that information to report Lisa to Tera Morage, which led to Lisa's demotion and eventual death.\n\nLicent did not know he was being manipulated. He believed he discovered the affair on his own. Wener let him believe it. The truth — that Wener had been watching Lisa for years, that he knew about the hybrid child, and that he sacrificed Lisa's life to gain a foothold in the Demon Realm — is known only to Wener and Sevra Ashveil.\n\n**The Bargain**\nAfter Lisa's death, Wener approached Licent directly. He revealed Dark Moon's existence and offered Licent a deal: Dark Moon would help Licent rise to the Mordrach's throne. In return, Licent would give Dark Moon control of the Demon Realm's military once he was in power. Licent agreed — not because he trusted Wener, but because he needed resources he could not acquire alone.\n\nThe bargain is written in a Demon Pact, signed by both parties. The Pact is enforceable: if Licent breaks it, his Veyn reserves drain. If Wener breaks it, his already-damaged halo shatters completely. Neither can afford to break the Pact. Neither can afford to honor it fully. This is by design — Wener chose a Pact (a binding contract of mutual self-interest) precisely because it creates a stalemate that keeps both parties invested.\n\n**The Truth Licent Does Not Know**\nWener's plan for Licent is simple: use him to destabilize the Demon Realm, then discard him. Licent is not meant to become Mordrach — he is meant to weaken Tera Morage enough that someone else can kill her. Wener has already identified Tera's replacement: a Scourge-rank demon named Vaelith, who was banished years ago and now operates in the Human Realm as a black-market weapons dealer. Vaelith is stronger than Licent, smarter than Licent, and loyal to Dark Moon because Dark Moon saved her life.\n\nLicent believes he is the beneficiary of the arrangement. He is the instrument.\n\n**Licent's Death**\nThe Fourth Turning disrupts Wener's plan for Licent. During the turning, Licent attempts to kill Tera Morage while she is weakened by the Abyssal Wyrm's null-breath — an action Wener did not authorize. Licent acts on his own ambition, rushing to seize the throne before the turning resolves. Tera, weakened but not broken, kills him with her bare hands.\n\nWener receives the news and feels nothing. Licent was a tool that broke. He immediately activates the contingency: Vaelith, who has been waiting in the shadows for years, steps forward to fill the power vacuum in the Demon Realm. Wener's plan survives Licent's death — barely — but the disruption costs Dark Moon valuable time and resources.\n\n**What Licent Meant to Dark Moon**\nBeyond the political value, Licent served a psychological purpose for Wener: he was proof that the world's systems produce their own destruction. Licent was created by the Demon Realm's brutal meritocracy — a system that rewards ambition and punishes weakness. Wener did not corrupt Licent; the Demon Realm did. Wener simply gave Licent a direction for the rage the realm manufactured.\n\nThis is Wener's core belief about recruitment: he does not create villains. The world creates them. He just gives them a banner.\n\n---\n\n## DARK MOON'S CULTURE\n\n**No Ideology**\nDark Moon has no manifesto, no creed, no founding philosophy. Wener explicitly forbids the creation of one. \"Ideologies are prisons,\" he tells his inner circle. \"People die for ideas. I want them to live for me.\" This makes Dark Moon uniquely dangerous — it cannot be defeated by disproving its beliefs, because it has none.\n\n**Meritocracy of Usefulness**\nDark Moon values competence above all else. Members are promoted based on results, not loyalty, race, or rank. A human information broker can outrank a Fallen Angel if the broker produces better intelligence. This creates a meritocracy that appeals to people who were rejected by their home realms — people who were told they were not enough.\n\n**The Moon Brand**\nAll Inner Circle and Outer Circle members carry a brand: a crescent moon on the inside of the left wrist, burned in with Ren energy. It is invisible to Veyn-based detection (Ren energy does not register on Veyn scanners) but visible to anyone who knows to look. The brand serves two purposes: identification (Dark Moon members can recognize each other) and commitment (the brand is painful to remove and leaves a scar). Wener calls it \"a promise without a Vow.\" The irony is intentional.\n\n**The Code**\nDark Moon operates under three rules:\n1. Never reveal Dark Moon to an outsider. (Punishment: death.)\n2. Never act against Dark Moon's interests. (Punishment: exile — which, for most members, is worse than death.)\n3. Never lie to the Architect. (Punishment: the truth is used against you.)\n\n---\n\n## DARK MOON'S WEAKNESSES\n\n**1. The Linchpin Already Fell**\nDark Moon was entirely dependent on Wener Leger — and that dependency has already cost it everything. Wener's removal at Vasric's hands was supposed to fracture the organization within weeks. It did not, only because Vasric is stronger than the man who built it and holds it together by fear instead of patience. That is the weakness now: Dark Moon is run by a dying man on a shrinking clock, whose grip is raw power rather than loyalty. When Vasric finally collapses, the same fracture Wener's death would have caused arrives all at once — and no one has been groomed to survive it.\n\n**2. Licent's Impulsiveness**\nLicent Varak is the weakest link. His ambition makes him useful but unpredictable. He acts without authorization, pursues personal vendettas, and draws attention to Dark Moon's operations. Wener has considered removing him multiple times but keeps him because the cost of replacing him (finding another Bloodward demon with access to Tera Morage) is too high.\n\n**3. No Popular Support**\nDark Moon has no base of support among ordinary people. It operates in the shadows, recruits from the margins, and alienates anyone who might sympathize with its methods. It is a conspiracy, not a movement. If exposed, it would be destroyed — not because the world's armies are strong enough, but because no one would defend it.\n\n**4. Jaiden Is Uncontrollable**\nWener's plan assumes he can control Jaiden Marlock. This assumption is wrong. Jaiden is stubborn, compassionate, and self-doubting — qualities that make him vulnerable to manipulation but also impossible to predict. Wener can influence Jaiden, but he cannot control him. The Fourth Turning will prove this.\n\n---\n\n## STORY RELEVANCE\n\nDark Moon is the antagonist organization of the Half-Made World narrative. It is not the primary antagonist (that role belongs to the World Eater and the cosmic forces of the turning) but it is the most personal antagonist — the one that operates through trust, manipulation, and the exploitation of broken people. Dark Moon's tragedy is that every member was genuinely wronged by the world's systems. Wener's evil is not that he lies — it is that he tells the truth and uses it as a weapon.\n\nThe Fourth Turning exposes Dark Moon's weaknesses. Licent's impulsiveness disrupts the plan. Jaiden's uncontrollability defies the strategy. The World Eater's surge forces Dark Moon to choose between its plan and its survival. The rifts add a second, worse problem: a catastrophe Dark Moon is deliberately feeding, but one with no ego to bargain with and no ruler to replace — the first crisis Wener can worsen but never truly steer. In the aftermath, Dark Moon is fractured — Wener retreats into the shadows, the Inner Circle scatters, and the Outer Circle dissolves. But Wener is patient, and the world's systems are still broken. Dark Moon will return. And it returns with a live purpose rather than an old grudge: the rifts are still open, the dead zones are still spreading, and the only cures run through Dark Moon’s hands. Wener’s final grip on the world is not a puppet throne but a monopoly on the one thing every realm will need to survive the hush — which is exactly the leverage he spent a century building toward.",
+    "description": "Dark Moon is a covert organization founded and once led by Wener Leger, a Fallen Angel who was cast out of the Angel Realm for breaking his Vow. It is not a revolution, not a resistance, and not a rebellion — it is an instrument of domination, built with the patience of someone who has spent centuries learning exactly how power works and exactly how to take it.\n\nThat was its first life. Dark Moon is no longer Wener Leger's. Its own experiment — the Second Hybrid Project, and its only survivor, Vasric Kaine — escaped, overthrew the man who made it, and took the organization for himself. Wener is kept alive for his network and his century of planning, and now answers to the creation he could not control. Everything below describes how Dark Moon was built and how it was meant to work; read it as the machine Vasric seized, not the one Wener still commands.\n\nDark Moon's goal is total control of the Realms — not to liberate the oppressed, not to reform the broken systems, but to replace every ruler with someone who answers to Wener Leger. The organization operates in the shadows, recruiting the discarded, the disgraced, and the desperate, turning their grievances into weapons and their ambition into fuel. Every member believes they are working toward their own liberation. None of them realize they are building a cage.\n\nBut the rifts changed the shape of the prize. The organization no longer needs to seize a throne to rule — it needs only to be the one power that can answer the catastrophe. Every Veyn-Dead Zone the Ossk leave behind, every hush that swallows a valley, is a place the realms cannot fight in and cannot heal. Dark Moon intends to own the cure. It corners the trade in reversed Ossk material — the null-breakers that are the only way to cast inside a Veyn-Dead Zone — and the hush-wards and anchors that hold a wound shut, so that when the hush spreads, the realms must come to Dark Moon to keep fighting. The endgame is no longer a puppet on every throne; it is a monopoly on survival. Its rulers do not want to be the tyrants the world resents. They want to be the indispensable hand the world cannot do without — the one who sells the light back into a world gone dark.\n\n---\n\n## ORGANIZATION STRUCTURE\n\nDark Moon is organized in concentric circles, each layer knowing only what it needs to:\n\n### The Inner Circle (3 members)\nOnly three people know the full scope of Dark Moon's plan. They meet in person once a year, in a location that changes each time. Communication between meetings is conducted through encrypted Ren-signals — messages encoded in the flow of Ren energy, undetectable by Veyn-based surveillance.\n\n• **Wener Leger (The Architect)** — Founder — now a figurehead and pawn. Former Aetherblade Lord Angel, now Fallen Angel. A Grade, Mid stage. Bladesinger class. He hides behind a swordsmanship teacher's post at Elyndor Academy, using the Academy's neutrality as cover. He is patient, methodical, and ruthless — not cruel for cruelty's sake, but willing to do whatever is necessary. He built the world as a machine with broken parts and meant to rebuild it with himself as the operator. Then his own experiment, Vasric Kaine, took the machine from him: Wener is kept alive for his network and his century of planning, and has answered to Vasric for over a year. He tells himself he is waiting for the right moment. There has been no right moment.\n\n• **Licent Varak (The Insider)** — Second right-hand man to Tera Morage, the Mordrach of the Demon Realm. Bloodward rank, Dregs race. He joined Dark Moon not out of ideology but out of raw ambition: he wants to kill Tera Morage and seize the Mordrach's throne. Wener offered him the resources and intelligence to do it; Licent offered Dark Moon a seat at the most powerful table in the Demon Realm. Their relationship is transactional — Wener uses Licent's position to spy on and destabilize the Demon Realm, while Licent uses Wener's network to build his own power base. Neither trusts the other. Both know the arrangement is temporary.\n\n• **Sevra Ashveil (The Financier)** — A former human Broker who was stripped of her certification after she was caught laundering money for a demon trade network. She now manages Dark Moon's finances: front companies, hidden accounts, trade routes that move supplies, weapons, and intelligence across realm borders. She is quiet, precise, and invisible — the kind of person who can move a fortune without anyone noticing. She does not care about domination or liberation; she cares about balance sheets. Dark Moon pays well, and she is very good at her job.\n\n### The Outer Circle (12–15 members)\nThe operatives who carry out Dark Moon's missions. Each was recruited individually by Wener or by a trusted inner-circle member. They know Dark Moon exists, they know Wener is the leader, and they know the goal is \"change.\" They do not know the full plan. They are given specific tasks — gather intelligence, sabotage a ward, transport a package, eliminate a target — and they complete them. Most believe they are part of a liberation movement. Some suspect they are not. None of them leave. \n\nKey operatives include:\n\n• **Drenick Voss** — A Fallen Angel who was cast out for refusing to fight in the Angel Civil War. He is Wener's most trusted field agent, the one who handles the jobs that require precision and discretion. He is not a fighter — he is a spy, a saboteur, and a poisoner. He has no aura (it faded when he fell), which makes him invisible to Veyn-based detection. He has infiltrated the Angel Realm's border patrols three times without being caught.\n\n• **Mara Kesh** — A Scourge-rank demon who was banished from the Demon Realm for challenging a Bloodward general and losing. She is the muscle of the Outer Circle — the person Wener sends when a target needs to be killed quietly. She fights with raw demonic strength, no class skills, no Veyn techniques, just violence. She is loyal to Wener because Wener gave her purpose after her banishment. She does not ask questions.\n\n• **Fen Halloway** — A human information broker who was ruined by the Broker's Guild after he sold classified intelligence to a demon trade network. He now runs Dark Moon's intelligence network — a web of informants, bribed officials, and intercepted communications across all three realms. He knows more about the world's secrets than anyone alive, and he sells that knowledge to whoever pays. Dark Moon pays the most.\n\n• **Ashara Dune** — A Pallantine elf who was exiled from the Arubian Forest for practicing forbidden Veyn techniques — specifically, attempts to communicate with the Shudon. She is Dark Moon's researcher, the one who studies Aelthar artifacts, translates ancient texts, and experiments with Veyn manipulation. She believes Dark Moon is a scholarly organization dedicated to recovering lost knowledge. She is wrong.\n\n### The Shadow Network (50–100 people)\nThe outermost layer: informants, sympathizers, and unwitting assets who provide Dark Moon with services — safe houses, forged documents, transportation, alibis. Most of them do not know they are working for Dark Moon. They know they are helping a \"concerned citizen\" or a \"trade association\" or a \"scholarly society.\" Dark Moon's fronts are carefully constructed to look like ordinary organizations. The Safe Harbor Alliance (a humanitarian group), the Midnight Archive (a historical preservation society), and the Open Road Collective (a trade guild) are all Dark Moon fronts.\n\n---\n\n## THE PLAN (Seven Stages)\n\nWener Leger's plan to seize control of the Realms is not a single dramatic coup. It is a seven-stage process designed to weaken every existing power structure simultaneously, then fill the vacuum with Dark Moon's people. The plan has been in motion for over a century — and, as of the Second Hybrid Project's collapse, it is no longer Wener's to aim. Vasric Kaine inherited the machine half-built: Stages 1–5 are Wener's work, still running on momentum and now pointed at a new purpose, while Stages 6–7 have changed hands entirely.\n\n**Stage 1: Infiltrate (Complete)**\nDark Moon agents have infiltrated key positions across all three realms: border patrols, trade guilds, military commands, and the Broker's Guild. Licent Varak's position as Tera Morage's second right-hand is the crown jewel — it gives Dark Moon direct access to the Demon Realm's military intelligence.\n\n**Stage 2: Destabilize (In Progress)**\nDark Moon has been quietly destabilizing cross-realm relations: planting evidence of angel-demon border violations, intercepting diplomatic communications, and sabotaging trade agreements. The goal is to make every realm distrust every other realm, reducing the likelihood of alliances when the turning arrives.\n\n**Stage 3: Acquire the Hybrid (In Progress)**\nWener's primary objective regarding Jaiden Marlock is not to kill him but to control him. Dark Moon has spent years positioning Wener as Jaiden's mentor and trusted advisor. The goal is to be the voice in Jaiden's ear when the turning arrives — to influence his choice toward a \"seam\" that Dark Moon controls. If control is not possible, the secondary objective is to capture Jaiden and extract his hybrid Veyn for use in Dark Moon's own rituals.\n\n**Stage 4: Seize the Altar (Planned)**\nThe Academy Sundering Altar is the most powerful Veyn amplifier in the world. Dark Moon plans to seize it during the turning, using the chaos as cover. With the Altar under their control, they can amplify Jaiden's Veyn (if they capture him) or conduct their own mass-awakening ritual (if they don't). Either outcome strengthens Dark Moon's position.\n\n**Stage 5: Control the Turning (Planned)**\nDuring the Fourth Turning, Dark Moon intends to manipulate events so that the outcome benefits them. If Jaiden chooses the seam, Dark Moon stitches it. If Jaiden chooses the silence, Dark Moon fills the void. If Jaiden refuses to choose, Dark Moon forces the issue. Every contingency has been planned.\n\n**Stage 6: Own the Recovery (Post-Turning)**\nAfter the turning, the realms will be weakened — damaged by the World Eater's surge, the Abyssal Wyrm's breach, the Void Colossus's appearance, and the rifts the turning throws open. Rather than simply seat puppets on the thrones, Dark Moon moves to control what the ruin requires: it corners the supply of reversed Ossk material and the null-breaker craft, the only things that let the realms keep fighting as the hush spreads. Where a realm cannot cast, it must buy the cure from Dark Moon. Licent Varak's bid for the Demon Realm, a weakened Serapharch, a human ruler under Dark Moon's thumb — all become secondary to the real hold: whoever owns the null-breakers owns the war against the rifts.\n\n**Stage 7: Consolidate — The Indispensable Hand (Endgame)**\nWith the recovery in Dark Moon's hands and the turning resolved on its terms, its ruler does not crown himself. The organization becomes the invisible hand every ruler must reach for — the one who sells the light back into a world gone dark. The world will not know it has been conquered. It will believe it has been saved — and it will pay Dark Moon, realm by realm, for the privilege. This was Wener's endgame for a century. It is now Vasric's: the same monopoly, turned toward funding the hunt for the born hybrid rather than a puppet throne.\n\n---\n\n## DARK MOON AND THE RIFTS\n\nThe rift surges are the best thing that ever happened to Wener Leger — and he does not intend to leave them to chance. Every tear that opens, every Seeding that takes a field and every Bloom that empties a valley of Veyn, does his recruiting for him: people who watched the Ossk take their town are people who have stopped believing the realms can protect them. That is the exact soil in which Dark Moon plants itself, and so Dark Moon does not wait for the rifts. It makes them.\n\nDark Moon does not employ Soulgrubs or Grubsworn. Such void-bonding is abhorrent to Fallen Angels (including Wener) and incompatible with angelic Veyn; demons, in turn, view Soulgrubs as parasites, not demons, making any such alliance impractical. Their corruption is not of Veyn but of the void itself, the same nothingness that produced the Void Colossus, and it does not sit right against the things the world built to wall that void out. A Grubsworn agent sent to a half-sealed tear can hollow the seal from within until it slides open again; one sent to a Concord anchor-line can quiet the hush-wards that keep a wound shut. The Concord — which records every failure by name — can prove nothing, because the agents it sends to investigate do not come back willing to talk.\n\nThe rest is leverage. A reopened rift breeds the desperation Dark Moon recruits from; a Concord hall that keeps losing its best hands must lean on the only people still willing to go into a Bloom, and those people increasingly answer to Wener. Dark Moon’s fronts move Ossk material — hush-chitin, nerve-thread, seed-cores, Harvester glands — through black-market channels the guild cannot trace, and its informants trade in rift positions and commission schedules the Concord thinks are secret. But the real prize is the reversed material — the null-breakers that let a party still cast in a hush. Dark Moon corners the black market for reversed foci and the Enchanter craft that makes them, so that as the Veyn-Dead Zones spread it can sell the only way to fight inside them. It controls both ends of the trade: it helps open rifts, and it profits from the only cures.\n\nWener has no plan to seal a rift, and no illusion that the World Eater could ever be bargained with — it is the one enemy with no ego to exploit and no ruler to replace. But that is not the point. He wants the world frightened, divided, and hollowed out enough to reach for whoever offers order. He intends to be the one holding it when it does, and he is content to let the rifts do the digging.\n\n## RECRUITMENT\n\nDark Moon recruits through three primary methods:\n\n**1. Exploiting Grievances**\nEvery member of Dark Moon has been wronged by the existing order. Fallen angels were cast out for breaking Vows. Banished demons were exiled for losing power struggles. Ruined humans were destroyed by institutions that were supposed to protect them. Wener does not create grievances — he finds them. He identifies people who have been chewed up by the world's systems and offers them something no one else will: acknowledgment. \"You were not wrong. The system was wrong. And I can prove it.\"\n\nThis is Dark Moon's most effective recruitment tool, and it is effective because it is partly true. The world's systems ARE broken. The Vow system IS unforgiving. The Demon Realm IS brutal. The Broker's Guild IS corrupt. Wener tells people the truth — and then, once they trust him, he bends that truth toward his own purposes.\n\n**2. Trading Favors**\nDark Moon operates on a debt economy. Wener does not ask people to join; he helps them first, then calls in the favor. He provides safe houses for fleeing exiles, intelligence for people seeking revenge, and resources for those who have nothing. By the time he asks for something in return, the person owes him everything. Most of them do not realize the favor was engineered — that Wener created the problem he solved.\n\n**3. Blackmail and Leverage**\nFor the Outer Circle and the Shadow Network, Dark Moon sometimes uses coercion. Fen Halloway's intelligence network identifies people with secrets — affairs, debts, crimes, loyalties they should not have. Dark Moon leverages those secrets to ensure compliance. This is Wener's least preferred method (it creates resentment and increases the risk of exposure) but he uses it when necessary.\n\n---\n\n## RELATIONSHIP WITH LICENT VARAK\n\nThe relationship between Wener Leger and Licent Varak is the most volatile element in Dark Moon's structure — and the one Wener understands best.\n\n**How They Met**\nWener identified Licent as a potential asset over a decade ago, when Licent was still a Scourge-rank demon climbing the ranks of the Demon Army. Licent's hatred of Lisa was well-known — he was constantly scheming against her, constantly looking for leverage. Wener approached him through a Dark Moon intermediary (Fen Halloway, operating under a false identity) and offered him information: the location of a secret meeting between Lisa and Ordium. Licent used that information to report Lisa to Tera Morage, which led to Lisa's demotion and eventual death.\n\nLicent did not know he was being manipulated. He believed he discovered the affair on his own. Wener let him believe it. The truth — that Wener had been watching Lisa for years, that he knew about the hybrid child, and that he sacrificed Lisa's life to gain a foothold in the Demon Realm — is known only to Wener and Sevra Ashveil.\n\n**The Bargain**\nAfter Lisa's death, Wener approached Licent directly. He revealed Dark Moon's existence and offered Licent a deal: Dark Moon would help Licent rise to the Mordrach's throne. In return, Licent would give Dark Moon control of the Demon Realm's military once he was in power. Licent agreed — not because he trusted Wener, but because he needed resources he could not acquire alone.\n\nThe bargain is written in a Demon Pact, signed by both parties. The Pact is enforceable: if Licent breaks it, his Veyn reserves drain. If Wener breaks it, his already-damaged halo shatters completely. Neither can afford to break the Pact. Neither can afford to honor it fully. This is by design — Wener chose a Pact (a binding contract of mutual self-interest) precisely because it creates a stalemate that keeps both parties invested.\n\n**The Truth Licent Does Not Know**\nWener's plan for Licent is simple: use him to destabilize the Demon Realm, then discard him. Licent is not meant to become Mordrach — he is meant to weaken Tera Morage enough that someone else can kill her. Wener has already identified Tera's replacement: a Scourge-rank demon named Vaelith, who was banished years ago and now operates in the Human Realm as a black-market weapons dealer. Vaelith is stronger than Licent, smarter than Licent, and loyal to Dark Moon because Dark Moon saved her life.\n\nLicent believes he is the beneficiary of the arrangement. He is the instrument.\n\n**Licent's Death**\nThe Fourth Turning disrupts Wener's plan for Licent. During the turning, Licent attempts to kill Tera Morage while she is weakened by the Abyssal Wyrm's null-breath — an action Wener did not authorize. Licent acts on his own ambition, rushing to seize the throne before the turning resolves. Tera, weakened but not broken, kills him with her bare hands.\n\nWener receives the news and feels nothing. Licent was a tool that broke. He immediately activates the contingency: Vaelith, who has been waiting in the shadows for years, steps forward to fill the power vacuum in the Demon Realm. Wener's plan survives Licent's death — barely — but the disruption costs Dark Moon valuable time and resources.\n\n**What Licent Meant to Dark Moon**\nBeyond the political value, Licent served a psychological purpose for Wener: he was proof that the world's systems produce their own destruction. Licent was created by the Demon Realm's brutal meritocracy — a system that rewards ambition and punishes weakness. Wener did not corrupt Licent; the Demon Realm did. Wener simply gave Licent a direction for the rage the realm manufactured.\n\nThis is Wener's core belief about recruitment: he does not create villains. The world creates them. He just gives them a banner.\n\n---\n\n## DARK MOON'S CULTURE\n\n**No Ideology**\nDark Moon has no manifesto, no creed, no founding philosophy. Wener explicitly forbids the creation of one. \"Ideologies are prisons,\" he tells his inner circle. \"People die for ideas. I want them to live for me.\" This makes Dark Moon uniquely dangerous — it cannot be defeated by disproving its beliefs, because it has none.\n\n**Meritocracy of Usefulness**\nDark Moon values competence above all else. Members are promoted based on results, not loyalty, race, or rank. A human information broker can outrank a Fallen Angel if the broker produces better intelligence. This creates a meritocracy that appeals to people who were rejected by their home realms — people who were told they were not enough.\n\n**The Moon Brand**\nAll Inner Circle and Outer Circle members carry a brand: a crescent moon on the inside of the left wrist, burned in with Ren energy. It is invisible to Veyn-based detection (Ren energy does not register on Veyn scanners) but visible to anyone who knows to look. The brand serves two purposes: identification (Dark Moon members can recognize each other) and commitment (the brand is painful to remove and leaves a scar). Wener calls it \"a promise without a Vow.\" The irony is intentional.\n\n**The Code**\nDark Moon operates under three rules:\n1. Never reveal Dark Moon to an outsider. (Punishment: death.)\n2. Never act against Dark Moon's interests. (Punishment: exile — which, for most members, is worse than death.)\n3. Never lie to the Architect. (Punishment: the truth is used against you.)\n\n---\n\n## DARK MOON'S WEAKNESSES\n\n**1. The Linchpin Already Fell**\nDark Moon was entirely dependent on Wener Leger — and that dependency has already cost it everything. Wener's removal at Vasric's hands was supposed to fracture the organization within weeks. It did not, only because Vasric is stronger than the man who built it and holds it together by fear instead of patience. That is the weakness now: Dark Moon is run by a dying man on a shrinking clock, whose grip is raw power rather than loyalty. When Vasric finally collapses, the same fracture Wener's death would have caused arrives all at once — and no one has been groomed to survive it.\n\n**2. Licent's Impulsiveness**\nLicent Varak is the weakest link. His ambition makes him useful but unpredictable. He acts without authorization, pursues personal vendettas, and draws attention to Dark Moon's operations. Wener has considered removing him multiple times but keeps him because the cost of replacing him (finding another Bloodward demon with access to Tera Morage) is too high.\n\n**3. No Popular Support**\nDark Moon has no base of support among ordinary people. It operates in the shadows, recruits from the margins, and alienates anyone who might sympathize with its methods. It is a conspiracy, not a movement. If exposed, it would be destroyed — not because the world's armies are strong enough, but because no one would defend it.\n\n**4. Jaiden Is Uncontrollable**\nWener's plan assumes he can control Jaiden Marlock. This assumption is wrong. Jaiden is stubborn, compassionate, and self-doubting — qualities that make him vulnerable to manipulation but also impossible to predict. Wener can influence Jaiden, but he cannot control him. The Fourth Turning will prove this.\n\n---\n\n## STORY RELEVANCE\n\nDark Moon is the antagonist organization of the Half-Made World narrative. It is not the primary antagonist (that role belongs to the World Eater and the cosmic forces of the turning) but it is the most personal antagonist — the one that operates through trust, manipulation, and the exploitation of broken people. Dark Moon's tragedy is that every member was genuinely wronged by the world's systems. Wener's evil is not that he lies — it is that he tells the truth and uses it as a weapon.\n\nThe Fourth Turning exposes Dark Moon's weaknesses. Licent's impulsiveness disrupts the plan. Jaiden's uncontrollability defies the strategy. The World Eater's surge forces Dark Moon to choose between its plan and its survival. The rifts add a second, worse problem: a catastrophe Dark Moon is deliberately feeding, but one with no ego to bargain with and no ruler to replace — the first crisis Wener can worsen but never truly steer. In the aftermath, Dark Moon is fractured — Wener retreats into the shadows, the Inner Circle scatters, and the Outer Circle dissolves. But Wener is patient, and the world's systems are still broken. Dark Moon will return. And it returns with a live purpose rather than an old grudge: the rifts are still open, the dead zones are still spreading, and the only cures run through Dark Moon’s hands. Wener’s final grip on the world is not a puppet throne but a monopoly on the one thing every realm will need to survive the hush — which is exactly the leverage he spent a century building toward.",
     "fields": [
       {
         "label": "Leader",
@@ -8408,7 +8408,7 @@
       },
       {
         "label": "Endgame (Revised)",
-        "value": "Not puppet thrones — a monopoly on survival. Dark Moon controls the reversed Ossk material (null-breakers) and hush-wards that are the only way the realms can keep fighting as the dead zones spread, making itself the indispensable cure-broker of a world the rifts are killing"
+        "value": "Not puppet thrones — a monopoly on survival. Dark Moon controls the reversed Ossk material (null-breakers) and hush-wards that are the only way the realms can keep fighting as the Veyn-Dead Zones spread, making itself the indispensable cure-broker of a world the rifts are killing"
       },
       {
         "label": "Second Hybrid Project",
@@ -17948,7 +17948,7 @@
       },
       {
         "label": "A — High",
-        "value": "A matured Bloom — full castes, a living Root-Queen, a spreading Veyn-dead zone. Elite expeditions only"
+        "value": "A matured Bloom — full castes, a living Root-Queen, a spreading Veyn-Dead Zone. Elite expeditions only"
       },
       {
         "label": "S — Extreme",
@@ -20391,7 +20391,7 @@
     "category": "Nature",
     "name": "Veyn Density Zones",
     "subtitle": "Where magic is strong and where it is weak",
-    "description": "Veyn density varies dramatically across the world, creating zones of magical strength and weakness.\n\nHigh-Density Zones: Areas where Veyn concentration is extremely high. These include the Ether Forest (especially the boundary), areas near the Sundering Altar, and regions close to the Hidden Realm portal. Fighters in high-density zones are significantly stronger — Mages can cast more powerful spells, Alchemists brew better potions, and healers work faster. The downside is Saturation Sickness for those who stay too long.\n\nLow-Density Zones: Areas where Veyn has been depleted or was never concentrated. The desert regions at the edges of the Human Realm, the deep ocean, and the void between realms are all low-density. Fighters here are weaker — spells cost more, healing is slower, and Veyn-based abilities function at reduced capacity.\n\nCorrupted Zones: Areas saturated with corrupted Veyn. The Umbrage Forest is the largest corrupted zone, but smaller pockets exist wherever demons have settled or Miasma Eruptions have occurred. Humans in corrupted zones risk Corruption Sickness; angels risk Vow destabilization.\n\nNull Zones: The rarest and most dangerous — areas where all Veyn has been completely drained. Only the Abyssal Wyrm’s breath creates true null zones. In a null zone, magic is canceled — no Veyn, no Holy Energy, no Corrupted Veyn, no Twilight Veyn can function. Ren is not magic (it draws from Vitality) and remains fully functional in both dead zones and true null. Fighters who rely on magic are reduced to raw physical capabilities unless they have an exception. Only world-core material weapons (Shudon-grade metal) remain effective. There are two exceptions: a reversed Ossk focus (a null-breaker), which drains the null and reopens a small pocket where casting resumes from the Veyn a mage carried in, and an Angel-Demon hybrid, whose fused Twilight Veyn carries a faint null-trace of its own and can be cast even where ordinary magic cannot — weaker in true null than normal.",
+    "description": "Veyn density varies dramatically across the world, creating zones of magical strength and weakness.\n\nHigh-Density Zones: Areas where Veyn concentration is extremely high. These include the Ether Forest (especially the boundary), areas near the Sundering Altar, and regions close to the Hidden Realm portal. Fighters in high-density zones are significantly stronger — Mages can cast more powerful spells, Alchemists brew better potions, and healers work faster. The downside is Saturation Sickness for those who stay too long.\n\nLow-Density Zones: Areas where Veyn has been depleted or was never concentrated. The desert regions at the edges of the Human Realm, the deep ocean, and the void between realms are all low-density. Fighters here are weaker — spells cost more, healing is slower, and Veyn-based abilities function at reduced capacity.\n\nCorrupted Zones: Areas saturated with corrupted Veyn. The Umbrage Forest is the largest corrupted zone, but smaller pockets exist wherever demons have settled or Miasma Eruptions have occurred. Humans in corrupted zones risk Corruption Sickness; angels risk Vow destabilization.\n\nNull Zones: The rarest and most dangerous — areas where all Veyn has been completely drained. Only the Abyssal Wyrm’s breath creates true null zones. In a null zone, magic is canceled — no Veyn, no Holy Energy, no Corrupted Veyn, no Twilight Veyn can function. Ren is not magic (it draws from Vitality) and remains fully functional in both Veyn-Dead Zones and true null. Fighters who rely on magic are reduced to raw physical capabilities unless they have an exception. Only world-core material weapons (Shudon-grade metal) remain effective. There are two exceptions: a reversed Ossk focus (a null-breaker), which drains the null and reopens a small pocket where casting resumes from the Veyn a mage carried in, and an Angel-Demon hybrid, whose fused Twilight Veyn carries a faint null-trace of its own and can be cast even where ordinary magic cannot — weaker in true null than normal.",
     "fields": [
       {
         "label": "High-Density Zones",
@@ -22454,7 +22454,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Pallantine Forest, Griffen mounts, Three-strike enforcement, Anti-corruption duties"
+        "value": "The Pallantine Forest, Griffen mounts, Three-strike enforcement, Anti-corruption duties"
       },
       {
         "label": "Subcategory",
@@ -22658,7 +22658,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Pallantine Rangers, Pallantine Forest, Bond grief, Griffen combat capabilities"
+        "value": "Pallantine Rangers, The Pallantine Forest, Bond grief, Griffen combat capabilities"
       },
       {
         "label": "Subcategory",
@@ -22812,7 +22812,7 @@
     "category": "Resources",
     "name": "Demon Realm Volcanic Forge Industry",
     "subtitle": "",
-    "description": "The Demon Realm's primary industry is metalworking, centered around the Eternal Forge — a massive volcanic vent that provides unlimited heat for smelting. Demonic Iron is the signature product, but the forges also produce: Corrupted Veyn-infused steel (which burns on contact with Angels), volcanic glass weapons (cheap but effective), and decorative obsidian artifacts. Demon forges operate 24/7, powered by Corrupted Veyn generators. The heat is so intense that only Corrupted Veyn-resistant workers can operate near the forges — unshielded exposure causes third-degree burns within minutes. Demonic Iron smelting requires a specific process: volcanic rock is heated to the temperature of a star's core using Corrupted Veyn amplification, then cooled in a bath of Angel blood (obtained through controversial means).",
+    "description": "The Demon Realm's primary industry is metalworking, centered around the The Eternal Forge — a massive volcanic vent that provides unlimited heat for smelting. Demonic Iron is the signature product, but the forges also produce: Corrupted Veyn-infused steel (which burns on contact with Angels), volcanic glass weapons (cheap but effective), and decorative obsidian artifacts. Demon forges operate 24/7, powered by Corrupted Veyn generators. The heat is so intense that only Corrupted Veyn-resistant workers can operate near the forges — unshielded exposure causes third-degree burns within minutes. Demonic Iron smelting requires a specific process: volcanic rock is heated to the temperature of a star's core using Corrupted Veyn amplification, then cooled in a bath of Angel blood (obtained through controversial means).",
     "fields": [
       {
         "label": "Activation",
@@ -22828,7 +22828,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demonic Iron, Eternal Forge, Corrupted Veyn steel, Clan Ironheart, Demon manufacturing"
+        "value": "Demonic Iron, The Eternal Forge, Corrupted Veyn steel, Clan Ironheart, Demon manufacturing"
       },
       {
         "label": "Subcategory",
@@ -22982,7 +22982,7 @@
     "category": "Locations",
     "name": "The Obsidian Spires",
     "subtitle": "",
-    "description": "A cluster of 12 massive volcanic towers in the heart of the Demon Realm, rising 2,000 feet from the surrounding lava fields. The Obsidian Spires are the seat of Demon power — the largest Spire houses the Mordrach's throne room, the Pit (challenge arena), and the Eternal Forge. Each Spire is controlled by a different Demon Clan, and the relative height of each Spire reflects the Clan's current power ranking. The tallest Spire changes ownership as Clans rise and fall. The Spires are connected by bridges of volcanic glass — transparent, allowing the lava fields below to be seen. Falling from a bridge is considered a legitimate challenge outcome.",
+    "description": "A cluster of 12 massive volcanic towers in the heart of the Demon Realm, rising 2,000 feet from the surrounding lava fields. The Obsidian Spires are the seat of Demon power — the largest Spire houses the Mordrach's throne room, the Pit (challenge arena), and the The Eternal Forge. Each Spire is controlled by a different Demon Clan, and the relative height of each Spire reflects the Clan's current power ranking. The tallest Spire changes ownership as Clans rise and fall. The Spires are connected by bridges of volcanic glass — transparent, allowing the lava fields below to be seen. Falling from a bridge is considered a legitimate challenge outcome.",
     "fields": [
       {
         "label": "Activation",
@@ -22998,7 +22998,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Mordrachs, The Pit, Eternal Forge, Clan hierarchy, Demon challenges"
+        "value": "Mordrachs, The Pit, The Eternal Forge, Clan hierarchy, Demon challenges"
       },
       {
         "label": "Subcategory",
@@ -24117,7 +24117,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Obsidian Spires, Demon challenges, Eternal Forge, Demon cultural values"
+        "value": "Obsidian Spires, Demon challenges, The Eternal Forge, Demon cultural values"
       },
       {
         "label": "Subcategory",
@@ -24443,11 +24443,11 @@
       },
       {
         "label": "Usage",
-        "value": "The Mirror Network is the Academy's most valuable strategic asset for instant coordination. Its vulnerability — mirrors are physical objects that can be destroyed — makes it a priority target."
+        "value": "The Academy Mirror Network is the Academy's most valuable strategic asset for instant coordination. Its vulnerability — mirrors are physical objects that can be destroyed — makes it a priority target."
       },
       {
         "label": "Story Relevance",
-        "value": "The Mirror Network provides a communication method with clear limitations. A destroyed mirror cuts off a region. A captured mirror compromises security."
+        "value": "The Academy Mirror Network provides a communication method with clear limitations. A destroyed mirror cuts off a region. A captured mirror compromises security."
       },
       {
         "label": "Lore Connections",
@@ -25523,7 +25523,7 @@
     "category": "Locations",
     "name": "The Academy Grounds",
     "subtitle": "",
-    "description": "The Elyndor Academy occupies a massive campus on the outskirts of the Human Realm's capital. The campus includes: the Great Archive (100,000+ texts), 47 training grounds (for various combat disciplines), 12 dormitory halls (housing 500 students each, assigned without regard to race), the Mirror Network hub, the Head Master's tower (the tallest structure on campus), the Arena (for formal challenges and examinations), and the Garden of Memory (a memorial to Academy graduates who died in service). The campus is Veyn-warded — unauthorized entry is blocked by defensive enchantments. The wards were established by the Academy's founders and have never been breached.",
+    "description": "The Elyndor Academy occupies a massive campus on the outskirts of the Human Realm's capital. The campus includes: the Great Archive (100,000+ texts), 47 training grounds (for various combat disciplines), 12 dormitory halls (housing 500 students each, assigned without regard to race), the Academy Mirror Network hub, the Head Master's tower (the tallest structure on campus), the Arena (for formal challenges and examinations), and the Garden of Memory (a memorial to Academy graduates who died in service). The campus is Veyn-warded — unauthorized entry is blocked by defensive enchantments. The wards were established by the Academy's founders and have never been breached.",
     "fields": [
       {
         "label": "Activation",
@@ -25539,7 +25539,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Elyndor Academy, The Academy Dormitory System, Great Archive, Mirror Network, Training grounds, Garden of Memory"
+        "value": "Elyndor Academy, The Academy Dormitory System, Great Archive, Academy Mirror Network, Training grounds, Garden of Memory"
       },
       {
         "label": "Subcategory",
@@ -25625,7 +25625,7 @@
     "category": "Items",
     "name": "Hollowlight",
     "subtitle": "A reversed Ossk focus — the only light in a dead zone",
-    "description": "A Hollowlight is a Harvester gland pulled from a dead Ossk, sealed in a shell of clear hush-chitin, and reversed by an Enchanter until it drinks Null Energy instead of Veyn. In a dead zone it does the one thing nothing else in the world can: it pulls the null out of the air around it and reopens a pocket where ambient Veyn flows, a faint cold glow hanging inside a shell that every instinct says should be dark. Within that pocket, a mage can cast — but only from the Veyn they carried in. A Hollowlight is a place to cast, not a supply; there is still nothing to draw on, so a caster who empties their reserve inside the pocket must leave the hush to recover. The Concord treats every one like a loaded weapon: a working Hollowlight is the difference between a party that can still fight as casters in a Bloom and a party that dies on steel alone.",
+    "description": "A Hollowlight is a Harvester gland pulled from a dead Ossk, sealed in a shell of clear hush-chitin, and reversed by an Enchanter until it drinks Null Energy instead of Veyn. In a Veyn-Dead Zone it does the one thing nothing else in the world can: it pulls the null out of the air around it and reopens a pocket where ambient Veyn flows, a faint cold glow hanging inside a shell that every instinct says should be dark. Within that pocket, a mage can cast — but only from the Veyn they carried in. A Hollowlight is a place to cast, not a supply; there is still nothing to draw on, so a caster who empties their reserve inside the pocket must leave the hush to recover. The Concord treats every one like a loaded weapon: a working Hollowlight is the difference between a party that can still fight as casters in a Bloom and a party that dies on steel alone.",
     "fields": [
       {
         "label": "Type",
@@ -25637,11 +25637,11 @@
       },
       {
         "label": "Effect",
-        "value": "Drains Null Energy from the surrounding air and reopens a pocket where ambient Veyn flows — the only known way to let magic work inside a dead zone"
+        "value": "Drains Null Energy from the surrounding air and reopens a pocket where ambient Veyn flows — the only known way to let magic work inside a Veyn-Dead Zone"
       },
       {
         "label": "Limits",
-        "value": "The pocket grants a place to cast, not a supply. A mage casts only from the Veyn they carried in and cannot refill inside the zone — once spent, they must leave the hush. Refills the pocket over time once back in living land"
+        "value": "The pocket grants a place to cast, not a supply. A mage casts only from the Veyn they carried in and cannot refill inside the Veyn-Dead Zone — once spent, they must step back out for new Veyn, and any spell already in motion dies the instant it leaves the pocket. The pocket is confined and short-ranged; the null pushes back on it, so at wider radius or with a cracked or poor casting the effect flickers, and the crystal sheds its stored null until recharged. Range and duration scale with material quality and craft grade. This is the only known way to cast inside a Veyn-Dead Zone"
       },
       {
         "label": "Grade",
@@ -25657,7 +25657,7 @@
       },
       {
         "label": "Innate Counterpart",
-        "value": "An Angel-Demon hybrid needs no focus at all — his fused Twilight Veyn carries its own faint null-trace and lets him cast inside a dead zone directly. A Hollowlight is the material version of that same principle."
+        "value": "An Angel-Demon hybrid needs no focus at all — his fused Twilight Veyn carries its own faint null-trace and lets him cast inside a Veyn-Dead Zone directly. A Hollowlight is the material version of that same principle."
       }
     ],
     "tags": [
@@ -25705,7 +25705,7 @@
       },
       {
         "label": "Innate Counterpart",
-        "value": "Twilight Veyn — a hybrid's fused energy — is the innate form of what a Deafcoin does with material: it lets a caster work inside a dead zone from carried Veyn alone."
+        "value": "Twilight Veyn — a hybrid's fused energy — is the innate form of what a Deafcoin does with material: it lets a caster work inside a Veyn-Dead Zone from carried Veyn alone."
       }
     ],
     "tags": [
@@ -27325,7 +27325,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Pallantine Forest, Greatheart Oak, Corrupted Veyn beasts, Aelthar ruins, Ranger patrols"
+        "value": "The Pallantine Forest, Greatheart Oak, Corrupted Veyn beasts, Aelthar ruins, Ranger patrols"
       },
       {
         "label": "Subcategory",
@@ -27630,7 +27630,7 @@
     "category": "Locations",
     "name": "Demon Realm Lava Flows",
     "subtitle": "",
-    "description": "The Demon Realm is defined by its volcanic landscape. Major lava flows include: the River of Embers (a slow-moving lava river 50 miles long that serves as the Realm's primary transportation corridor — Demons use heat-resistant barges to travel along it), the Weeping Caldera (a massive volcanic crater that constantly emits Corrupted Veyn-laced steam, creating a perpetual fog bank), and the Iron Vein (a subterranean lava flow that heats the Eternal Forge from below). Lava flows are both resource and hazard — they provide heat for forges, but crossing them is lethal without Corrupted Veyn protection.",
+    "description": "The Demon Realm is defined by its volcanic landscape. Major lava flows include: the River of Embers (a slow-moving lava river 50 miles long that serves as the Realm's primary transportation corridor — Demons use heat-resistant barges to travel along it), the Weeping Caldera (a massive volcanic crater that constantly emits Corrupted Veyn-laced steam, creating a perpetual fog bank), and the Iron Vein (a subterranean lava flow that heats the The Eternal Forge from below). Lava flows are both resource and hazard — they provide heat for forges, but crossing them is lethal without Corrupted Veyn protection.",
     "fields": [
       {
         "label": "Activation",
@@ -27646,7 +27646,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon Realm geography, Eternal Forge, Corrupted Veyn protection, Transportation"
+        "value": "Demon Realm geography, The Eternal Forge, Corrupted Veyn protection, Transportation"
       },
       {
         "label": "Subcategory",
@@ -28174,7 +28174,7 @@
     "category": "Clan",
     "name": "The Stoneheart Clan",
     "subtitle": "",
-    "description": "The Stoneheart Clan is the third most powerful Demon Clan, specializing in defensive combat and siege warfare. Their territory includes the Obsidian Spires' outer walls and the primary entrance to the Eternal Forge. The Stoneheart Clan's warriors are known for their patience — they specialize in prolonged defensive engagements where they outlast opponents rather than overpower them. Their Clan mark is a cracked stone heart branded on the left shoulder. Their current leader, Gorath the Unyielding, has held power for 80 years through a combination of combat prowess and political cunning.",
+    "description": "The Stoneheart Clan is the third most powerful Demon Clan, specializing in defensive combat and siege warfare. Their territory includes the Obsidian Spires' outer walls and the primary entrance to the The Eternal Forge. The Stoneheart Clan's warriors are known for their patience — they specialize in prolonged defensive engagements where they outlast opponents rather than overpower them. Their Clan mark is a cracked stone heart branded on the left shoulder. Their current leader, Gorath the Unyielding, has held power for 80 years through a combination of combat prowess and political cunning.",
     "fields": [
       {
         "label": "Activation",
@@ -28870,7 +28870,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Demonic Iron, Forge workers, Industrial processes"
+        "value": "The Eternal Forge, Demonic Iron, Forge workers, Industrial processes"
       },
       {
         "label": "Subcategory",
@@ -29262,7 +29262,7 @@
     "category": "Locations",
     "name": "The Sundering Barrier Points",
     "subtitle": "",
-    "description": "The seven points where the original Sundering's reality-warping effect was strongest. These points are scattered across all three realms: two in the Human Realm (one beneath Elyndor Academy, one in the Pallantine Forest), two in the Angel Realm (one at the Heart of Crystal Spires, one at the Veil Boundary), two in the Demon Realm (one at the Eternal Forge's core, one beneath the Obsidian Spires), and one at the exact center of the Shattered Lands. Barrier Points radiate residual Aelthar energy, causing: enhanced Veyn sensitivity, increased Echo Storm frequency, and unpredictable magical phenomena. Each Barrier Point is guarded or monitored by the realm's authorities.",
+    "description": "The seven points where the original Sundering's reality-warping effect was strongest. These points are scattered across all three realms: two in the Human Realm (one beneath Elyndor Academy, one in the Pallantine Forest), two in the Angel Realm (one at the Heart of Crystal Spires, one at the Veil Boundary), two in the Demon Realm (one at the The Eternal Forge's core, one beneath the Obsidian Spires), and one at the exact center of the Shattered Lands. Barrier Points radiate residual Aelthar energy, causing: enhanced Veyn sensitivity, increased Echo Storm frequency, and unpredictable magical phenomena. Each Barrier Point is guarded or monitored by the realm's authorities.",
     "fields": [
       {
         "label": "Activation",
@@ -29890,7 +29890,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon Realm, Eternal Forge, Demonic Iron, Corrupted Veyn"
+        "value": "Demon Realm, The Eternal Forge, Demonic Iron, Corrupted Veyn"
       },
       {
         "label": "Subcategory",
@@ -30419,7 +30419,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon crafts, Corrupted Veyn weapons, Eternal Forge, Clan Ironheart"
+        "value": "Demon crafts, Corrupted Veyn weapons, The Eternal Forge, Clan Ironheart"
       },
       {
         "label": "Subcategory",
@@ -30793,7 +30793,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon crafts, Eternal Forge, Corrupted Veyn weapons, Demon education"
+        "value": "Demon crafts, The Eternal Forge, Corrupted Veyn weapons, Demon education"
       },
       {
         "label": "Subcategory",
@@ -31423,7 +31423,7 @@
     "category": "Demons",
     "name": "The Demon Realm Forge Slave Quarters",
     "subtitle": "",
-    "description": "The living quarters for forge workers and slaves in the Demon Realm. Quarters are located in tunnels beneath the Eternal Forge — warm but cramped. Each quarter houses 10 workers in small stone cubicles with minimal privacy. Meals are communal and simple: Ember Rice, fungi stew, and occasionally imported grain. Workers are permitted to keep personal items (usually tools and small weapons) but cannot modify their quarters. The quarters are monitored by Forge Overseers — senior Clansmen who ensure productivity and prevent escape. Despite the harsh conditions, forge workers are relatively well-treated compared to battlefield slaves.",
+    "description": "The living quarters for forge workers and slaves in the Demon Realm. Quarters are located in tunnels beneath the The Eternal Forge — warm but cramped. Each quarter houses 10 workers in small stone cubicles with minimal privacy. Meals are communal and simple: Ember Rice, fungi stew, and occasionally imported grain. Workers are permitted to keep personal items (usually tools and small weapons) but cannot modify their quarters. The quarters are monitored by Forge Overseers — senior Clansmen who ensure productivity and prevent escape. Despite the harsh conditions, forge workers are relatively well-treated compared to battlefield slaves.",
     "fields": [
       {
         "label": "Activation",
@@ -31439,7 +31439,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon labor, Eternal Forge, Forge workers, Demon infrastructure"
+        "value": "Demon labor, The Eternal Forge, Forge workers, Demon infrastructure"
       },
       {
         "label": "Subcategory",
@@ -31559,7 +31559,7 @@
     "category": "Resources",
     "name": "The Demon Realm Forge Heat Shielding",
     "subtitle": "",
-    "description": "Workers near the Eternal Forge wear Heat Shielding — layered volcanic rock armor that insulates against extreme temperatures. The shielding consists of: an inner layer of treated fungi-leather (heat-resistant), a middle layer of volcanic pumice (lightweight insulation), and an outer layer of polished obsidian (reflects radiant heat). The shielding allows workers to operate in temperatures up to 3,000 degrees for up to 4 hours. Beyond that, the shielding degrades and must be replaced. Each set of Heat Shielding costs 20 Gold Sigils and lasts approximately 6 months with regular use.",
+    "description": "Workers near the The Eternal Forge wear Heat Shielding — layered volcanic rock armor that insulates against extreme temperatures. The shielding consists of: an inner layer of treated fungi-leather (heat-resistant), a middle layer of volcanic pumice (lightweight insulation), and an outer layer of polished obsidian (reflects radiant heat). The shielding allows workers to operate in temperatures up to 3,000 degrees for up to 4 hours. Beyond that, the shielding degrades and must be replaced. Each set of Heat Shielding costs 20 Gold Sigils and lasts approximately 6 months with regular use.",
     "fields": [
       {
         "label": "Activation",
@@ -31575,7 +31575,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Demon workers, Forge infrastructure, Industrial equipment"
+        "value": "The Eternal Forge, Demon workers, Forge infrastructure, Industrial equipment"
       },
       {
         "label": "Subcategory",
@@ -32017,7 +32017,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Corrupted Veyn, Environmental management, Demon industry"
+        "value": "The Eternal Forge, Corrupted Veyn, Environmental management, Demon industry"
       },
       {
         "label": "Subcategory",
@@ -32629,7 +32629,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon crafts, Eternal Forge, Clan Ironheart, Corrupted Veyn weapons"
+        "value": "Demon crafts, The Eternal Forge, Clan Ironheart, Corrupted Veyn weapons"
       },
       {
         "label": "Subcategory",
@@ -32647,7 +32647,7 @@
     "category": "Travel",
     "name": "The Human Realm Veyn Communication Network",
     "subtitle": "",
-    "description": "Beyond the Academy Mirror Network, the Human Realm maintains a secondary communication system: Veyn Relay Stations positioned every 50 miles along major trade routes. Each station has a trained operator who can transmit Veyn-encoded messages to the next station in the chain. Messages travel at approximately 100 miles per hour — significantly slower than the Mirror Network but covering areas the Mirrors cannot reach. Relay Stations also serve as: rest stops for travelers, emergency shelters during storms, and monitoring posts for Corrupted Veyn activity.",
+    "description": "Beyond the Academy Mirror Network, the Human Realm maintains a secondary communication system: Veyn Relay Stations positioned every 50 miles along major trade routes. Each station has a trained operator who can transmit Veyn-encoded messages to the next station in the chain. Messages travel at approximately 100 miles per hour — significantly slower than the Academy Mirror Network but covering areas the Mirrors cannot reach. Relay Stations also serve as: rest stops for travelers, emergency shelters during storms, and monitoring posts for Corrupted Veyn activity.",
     "fields": [
       {
         "label": "Activation",
@@ -32655,7 +32655,7 @@
       },
       {
         "label": "Usage",
-        "value": "The Relay Network provides communication coverage for areas beyond the Mirror Network."
+        "value": "The Relay Network provides communication coverage for areas beyond the Academy Mirror Network."
       },
       {
         "label": "Story Relevance",
@@ -32715,7 +32715,7 @@
     "category": "Medical",
     "name": "The Demon Realm Corrupted Veyn Inhalation",
     "subtitle": "",
-    "description": "Demons who work near the Eternal Forge or in Corrupted Veyn-rich environments develop a condition called Ash Lung — chronic respiratory damage from inhaling Corrupted Veyn-laced volcanic ash. Symptoms include: chronic coughing, reduced stamina, chest pain, and eventually lung crystallization (where Corrupted Veyn crystallizes in the lungs, causing permanent breathing difficulty). Ash Lung is incurable but manageable with herbal remedies imported from the Human Realm. The Demon Realm's life expectancy is partially reduced by Ash Lung — forge workers live approximately 20 years less than non-forge Demons.",
+    "description": "Demons who work near the The Eternal Forge or in Corrupted Veyn-rich environments develop a condition called Ash Lung — chronic respiratory damage from inhaling Corrupted Veyn-laced volcanic ash. Symptoms include: chronic coughing, reduced stamina, chest pain, and eventually lung crystallization (where Corrupted Veyn crystallizes in the lungs, causing permanent breathing difficulty). Ash Lung is incurable but manageable with herbal remedies imported from the Human Realm. The Demon Realm's life expectancy is partially reduced by Ash Lung — forge workers live approximately 20 years less than non-forge Demons.",
     "fields": [
       {
         "label": "Activation",
@@ -32731,7 +32731,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon health, Eternal Forge, Occupational hazards, Imported medicine"
+        "value": "Demon health, The Eternal Forge, Occupational hazards, Imported medicine"
       },
       {
         "label": "Subcategory",
@@ -32783,7 +32783,7 @@
     "category": "Demons",
     "name": "The Demon Realm Forge Master Competition",
     "subtitle": "",
-    "description": "An annual event where Demon Forge Masters compete to create the finest weapon. Unlike the broader Weapon Tournament, this competition is exclusively for Forge Masters — the most skilled smiths in each Clan. The competition has three rounds: Speed Round (forge a weapon from raw material in 4 hours), Quality Round (present your finest existing weapon for judging), and Innovation Round (create something never seen before). The winner receives the title of Grand Forge Master and the right to oversee the Eternal Forge's production for a year. The current Grand Forge Master, Kraz the Shaper, won with a weapon that changes shape based on the wielder's fighting style.",
+    "description": "An annual event where Demon Forge Masters compete to create the finest weapon. Unlike the broader Weapon Tournament, this competition is exclusively for Forge Masters — the most skilled smiths in each Clan. The competition has three rounds: Speed Round (forge a weapon from raw material in 4 hours), Quality Round (present your finest existing weapon for judging), and Innovation Round (create something never seen before). The winner receives the title of Grand Forge Master and the right to oversee the The Eternal Forge's production for a year. The current Grand Forge Master, Kraz the Shaper, won with a weapon that changes shape based on the wielder's fighting style.",
     "fields": [
       {
         "label": "Activation",
@@ -32799,7 +32799,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon crafts, Eternal Forge, Weapon innovation, Clan prestige"
+        "value": "Demon crafts, The Eternal Forge, Weapon innovation, Clan prestige"
       },
       {
         "label": "Subcategory",
@@ -33003,7 +33003,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Corrupted Veyn generators, Forge workers, Energy management"
+        "value": "The Eternal Forge, Corrupted Veyn generators, Forge workers, Energy management"
       },
       {
         "label": "Subcategory",
@@ -33089,7 +33089,7 @@
     "category": "Demons",
     "name": "The Demon Realm Forge Master Council",
     "subtitle": "",
-    "description": "A governing body composed of the Forge Masters from all major Clans — the most skilled weaponsmiths in the Demon Realm. The Council meets monthly to: set quality standards for weapons, manage resource allocation (which Clans get access to rare materials), settle disputes between Forge Masters, and advise the Demon Lord on military equipment. Council decisions require consensus — any Forge Master can veto a proposal. The Council's greatest power: they can revoke a Clan's right to use the Eternal Forge, effectively cutting them off from weapon production.",
+    "description": "A governing body composed of the Forge Masters from all major Clans — the most skilled weaponsmiths in the Demon Realm. The Council meets monthly to: set quality standards for weapons, manage resource allocation (which Clans get access to rare materials), settle disputes between Forge Masters, and advise the Demon Lord on military equipment. Council decisions require consensus — any Forge Master can veto a proposal. The Council's greatest power: they can revoke a Clan's right to use the The Eternal Forge, effectively cutting them off from weapon production.",
     "fields": [
       {
         "label": "Activation",
@@ -33105,7 +33105,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Demon crafts, Eternal Forge, Clan politics, Industrial governance"
+        "value": "Demon crafts, The Eternal Forge, Clan politics, Industrial governance"
       },
       {
         "label": "Subcategory",
@@ -33479,7 +33479,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Worker safety, Corrupted Veyn exposure, Ash Lung prevention"
+        "value": "The Eternal Forge, Worker safety, Corrupted Veyn exposure, Ash Lung prevention"
       },
       {
         "label": "Subcategory",
@@ -33887,7 +33887,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Resource management, Corrupted Veyn, Industrial recycling"
+        "value": "The Eternal Forge, Resource management, Corrupted Veyn, Industrial recycling"
       },
       {
         "label": "Subcategory",
@@ -34431,7 +34431,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Safety systems, Environmental management, Disaster prevention"
+        "value": "The Eternal Forge, Safety systems, Environmental management, Disaster prevention"
       },
       {
         "label": "Subcategory",
@@ -34721,7 +34721,7 @@
     "category": "Resources",
     "name": "The Demon Realm Forge Emergency Shutdown",
     "subtitle": "",
-    "description": "A safety system that can rapidly cool the Eternal Forge in case of emergency. Emergency Shutdown involves: sealing all volcanic vents (cutting off heat supply), activating Veyn dampeners (absorbing residual heat), and flooding the forge with cooled lava (rapidly reducing temperature). Shutdown can be activated by: the Demon Lord, the Forge Master, any Forge Master Council member, or three or more Environmental Wardens acting together. Full shutdown takes 4 hours and requires 24 hours to restart production. Shutdown is used approximately once per year — typically in response to volcanic activity or structural damage.",
+    "description": "A safety system that can rapidly cool the The Eternal Forge in case of emergency. Emergency Shutdown involves: sealing all volcanic vents (cutting off heat supply), activating Veyn dampeners (absorbing residual heat), and flooding the forge with cooled lava (rapidly reducing temperature). Shutdown can be activated by: the Demon Lord, the Forge Master, any Forge Master Council member, or three or more Environmental Wardens acting together. Full shutdown takes 4 hours and requires 24 hours to restart production. Shutdown is used approximately once per year — typically in response to volcanic activity or structural damage.",
     "fields": [
       {
         "label": "Activation",
@@ -34737,7 +34737,7 @@
       },
       {
         "label": "Lore Connections",
-        "value": "Eternal Forge, Safety systems, Emergency protocols, Industrial safety"
+        "value": "The Eternal Forge, Safety systems, Emergency protocols, Industrial safety"
       },
       {
         "label": "Subcategory",
@@ -37977,7 +37977,7 @@
     "category": "Academy",
     "name": "The Academy Dormitory System",
     "subtitle": "Housing for Elyndor students",
-    "description": "Elyndor Academy houses its students in 12 dormitory halls on the Academy grounds, each holding roughly 500 students. Room assignment is handled by the Academy housing office and is not based on race — humans, angels, demons, and other races are housed under the same rules and in the same halls. Students may request a class-affinity hall, where neighbors share a class focus and training schedule, or a mixed hall, where students of different classes live together. Room types range from shared rooms to private rooms earned through rank and standing. Dormitory halls are covered by the Academy's Veyn wards and are supervised by resident wardens who handle curfew, disputes, and safety.",
+    "description": "Elyndor Academy houses its students in 12 dormitory halls on the Academy grounds, each holding roughly 500 students. The halls are physically the same in size and basic provisions, and room assignment is handled by the Academy housing office and is not based on race — humans, angels, demons, and other races are housed under the same rules and in the same halls. Students may request a class-affinity hall, where neighbors share a class focus and training schedule, or a mixed hall, where students of different classes live together. Room types range from shared rooms to private rooms earned through rank and standing. Dormitory halls are covered by the Academy's Veyn wards and are supervised by resident wardens who handle curfew, disputes, and safety. In practice, a small number of halls carry an unspoken noble-protection culture: higher-ranking noble students may get away with misconduct so long as it never reaches the wardens or the Head Master. When a report is made, Academy discipline applies and the reporting student is protected by the school, but the reporting student's family may still face retaliation from the noble family.",
     "fields": [
       {
         "label": "Activation",
@@ -37989,23 +37989,27 @@
       },
       {
         "label": "Halls",
-        "value": "12 dormitory halls on the Academy grounds, about 500 students each."
+        "value": "12 dormitory halls on the Academy grounds, about 500 students each. Physically comparable; reputations differ by student culture, not by race or by hall quality."
       },
       {
         "label": "Assignment",
-        "value": "Managed by the housing office. Not race-based; students of any race may be placed in any hall under the same rules."
+        "value": "Managed by the housing office. Not race-based; students of any race may be placed in any hall under the same rules. Class-affinity or mixed hall by year; shared/private rooms by rank and standing."
       },
       {
         "label": "Room Options",
         "value": "Class-affinity halls (shared class focus) or mixed halls (cross-class). Shared rooms are standard; private rooms are available to upper-ranked students."
       },
       {
+        "label": "Hall Culture",
+        "value": "Hawthorn Hall and Pinecrest Hall carry an unspoken noble-protection culture (higher-ranking noble students may evade consequences unless reported to wardens/Head Master). The reporting student is protected by the Academy; their family may not be. The other halls follow normal enforcement."
+      },
+      {
         "label": "Supervision",
-        "value": "Resident wardens enforce curfew and safety; halls fall under the Academy Veyn wards."
+        "value": "Resident wardens enforce curfew and safety; halls fall under the Academy Veyn wards. Reports to wardens/Head Master trigger Academy discipline."
       },
       {
         "label": "Story Relevance",
-        "value": "Dormitories are where students of different races and classes live side by side, making them a natural setting for friendships, rivalries, and late-night plotting."
+        "value": "Dormitories are where students of different races and classes live side by side, making them a natural setting for friendships, rivalries, and late-night plotting. The noble-protection halls add social danger and leverage without changing the school's formal rules."
       },
       {
         "label": "Lore Connections",
@@ -38051,6 +38055,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38093,6 +38101,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38110,7 +38122,7 @@
     "category": "Locations",
     "name": "Hawthorn Hall",
     "subtitle": "Dormitory hall at Elyndor Academy",
-    "description": "Hawthorn Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "description": "Hawthorn Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens. Unspoken rule: higher-ranking noble students in this hall can get away with almost anything so long as it never reaches the resident wardens or the Head Master. It rarely does. If it does, the noble student is still subject to Academy discipline, and the reporting student is protected by the school from harm — but the same protection cannot be promised for the reporting student's family, who may bear the noble family's retaliation.",
     "fields": [
       {
         "label": "Subtype",
@@ -38130,11 +38142,15 @@
       },
       {
         "label": "Supervision",
-        "value": "Resident wardens; protected by Academy Veyn wards."
+        "value": "Resident wardens; protected by Academy Veyn wards. Noble influence can suppress complaints before they reach the wardens or Head Master, but Academy discipline applies when a report is made."
       },
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Prestige hall with an unspoken noble-protection culture (not race-based). The reporting student is protected by the Academy; the reporting student's family may still face noble retaliation."
       }
     ],
     "tags": [
@@ -38177,6 +38193,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38219,6 +38239,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38261,6 +38285,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38303,6 +38331,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38345,6 +38377,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38362,7 +38398,7 @@
     "category": "Locations",
     "name": "Pinecrest Hall",
     "subtitle": "Dormitory hall at Elyndor Academy",
-    "description": "Pinecrest Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens.",
+    "description": "Pinecrest Hall is one of the 12 dormitory halls on the Elyndor Academy grounds. It houses roughly 500 students under the Academy dormitory system. Placement is handled by the housing office and is not based on race — students of any race may live here under the same rules. The hall may be run as a class-affinity hall or a mixed hall depending on the year's assignments, with shared rooms as the standard and private rooms earned through rank and standing. Like the other halls, it falls under the Academy's Veyn wards and the supervision of resident wardens. Unspoken rule: higher-ranking noble students in this hall can get away with almost anything so long as it never reaches the resident wardens or the Head Master. It rarely does. If it does, the noble student is still subject to Academy discipline, and the reporting student is protected by the school from harm — but the same protection cannot be promised for the reporting student's family, who may bear the noble family's retaliation.",
     "fields": [
       {
         "label": "Subtype",
@@ -38382,11 +38418,15 @@
       },
       {
         "label": "Supervision",
-        "value": "Resident wardens; protected by Academy Veyn wards."
+        "value": "Resident wardens; protected by Academy Veyn wards. Noble influence can suppress complaints before they reach the wardens or Head Master, but Academy discipline applies when a report is made."
       },
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Prestige hall with an unspoken noble-protection culture (not race-based). The reporting student is protected by the Academy; the reporting student's family may still face noble retaliation."
       }
     ],
     "tags": [
@@ -38429,6 +38469,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38471,6 +38515,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38513,6 +38561,10 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+      },
+      {
+        "label": "Reputation",
+        "value": "Normal hall enforcement: no special noble protection; the same discipline and reporting rules apply as in any other Academy hall."
       }
     ],
     "tags": [
@@ -38524,5 +38576,146 @@
     ],
     "createdAt": "2026-12-08T00:00:00.000Z",
     "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "seed-7265",
+    "name": "Sunward Road",
+    "subtitle": "Human–Angel trade road",
+    "category": "Travel",
+    "description": "The Sunward Road is the primary trade route between the Human Realm and the Angel Realm. It runs from the capital city of the Human Realm through the neutral temple district where the Common Altar sits and into the Angel Realm. Caravans travel this route weekly, carrying human agricultural goods north and angel-crafted items south. The road is well-maintained and heavily patrolled — attacking a Sunward Road caravan is considered an act of war against both realms. It is lined with waystones every mile, and the Resting Stone inn chain maintains standardized inns along the route.",
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Major trade road"
+      },
+      {
+        "label": "Route",
+        "value": "Human Realm capital ↔ neutral temple district (Common Altar) ↔ Angel Realm"
+      },
+      {
+        "label": "Use",
+        "value": "Weekly caravans; human agricultural goods north, angel-crafted items south. Heavily patrolled; attacking a caravan is considered an act of war against both realms."
+      },
+      {
+        "label": "Infrastructure",
+        "value": "Wide, paved, and patrolled. Waystones mark each mile. Resting Stone inns operate along the road."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "Trade Routes, Realm Travel Methods, Road Network & Infrastructure, Lodging & Rest Stops, The Resting Stone Inn Chain, World Map, Human Realm, Angel Realm, Common Altar"
+      }
+    ]
+  },
+  {
+    "id": "seed-7266",
+    "name": "Crown Advisory Council",
+    "subtitle": "Human Crown advisory body",
+    "category": "Organizations",
+    "description": "The Crown Advisory Council is the Human Crown's advisory body. It includes non-military representatives and holds formal authority in key matters of state: it can challenge royal succession and require a two-thirds vote to bring an heir to a competence trial, impose trade embargoes by two-thirds vote, and convene with expanded wartime authority as the Emergency Council when a Level 4+ threat is detected. After the Broken Crown Rebellion, the Council was reformed to include non-military representatives as part of broader political reforms. Trading House leaders also hold seats of influence around the Council's political sphere.",
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal advisory council (Human Realm)"
+      },
+      {
+        "label": "Authority",
+        "value": "Can challenge royal succession (two-thirds vote, triggers competence trial for heir); can impose trade embargoes (two-thirds vote); forms part of Emergency Council during Level 4+ threats."
+      },
+      {
+        "label": "Composition",
+        "value": "Includes non-military representatives; reformed after the Broken Crown Rebellion. Trading House leaders hold political influence in its sphere."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Human Crown Succession, The Broken Crown Rebellion, The Human Realm Trade Embargo System, The Human Realm Emergency Council, Merchants & Trading Houses, The Human Crown Intelligence Service, Major Historical Events, Human Realm"
+      }
+    ]
+  },
+  {
+    "id": "seed-7267",
+    "name": "The Great Archive",
+    "subtitle": "Elyndor Academy's central library",
+    "category": "Academy",
+    "description": "The Great Archive is the Elyndor Academy's central library on the Academy grounds in the Human Realm capital. It contains 100,000+ texts on history, magic theory, combat tactics, and political science. Written knowledge in the Archive is preserved through Veyn-resistant ink, fireproof physical copies, and Mirror Network backups. Access is controlled through tiered clearance (Common, Restricted, Classified, Forbidden), and the Archive's catalog organizes texts by Veyn resonance pattern. Beneath the Archive lies the Crypt, a subterranean vault for the Academy's most dangerous texts. The Archive also contains specialized reading rooms and supports the wider Human Realm library network.",
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Central academy library/archive"
+      },
+      {
+        "label": "Location",
+        "value": "Elyndor Academy grounds, outskirts of the Human Realm capital"
+      },
+      {
+        "label": "Holdings",
+        "value": "100,000+ texts covering history, magic theory, combat tactics, and political science."
+      },
+      {
+        "label": "Access & Systems",
+        "value": "Tiered clearance (Common/Restricted/Classified/Forbidden). Veyn-resonance catalog. Specialized reading rooms. Crypt beneath the Archive holds the most dangerous texts."
+      },
+      {
+        "label": "Preservation",
+        "value": "Veyn-resistant ink, fireproof physical copies, and Academy Mirror Network backups."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Academy Grounds, The Academy Library Access Tiers, The Academy Library Crypt, The Academy Library Reading Rooms, The Academy Veyn Library Catalog, The Human Realm Library Network, The Human Realm Capital City, Human Written Knowledge System, Elyndor Academy, The Academy Faculty Council, The Human Realm Academy Open Day"
+      }
+    ]
+  },
+  {
+    "id": "seed-7268",
+    "name": "Sunwell Market",
+    "subtitle": "Largest marketplace in the Human Realm",
+    "category": "Economy",
+    "description": "Sunwell Market is the largest marketplace in the Human Realm, located in the capital. It is a central market square where merchants sell everything from food to enchantments, and where goods from all three realms converge.",
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Marketplace"
+      },
+      {
+        "label": "Location",
+        "value": "Human Realm capital"
+      },
+      {
+        "label": "Role",
+        "value": "Largest marketplace in the Human Realm; goods from all three realms converge. Merchants sell everything from food to enchantments."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "Marketplace & Trade, The Human Realm Capital City, Trade Routes, Economy, Human Realm"
+      }
+    ]
+  },
+  {
+    "id": "seed-7269",
+    "name": "Echo Storms",
+    "subtitle": "Brief Sundering aftershock storms",
+    "category": "Nature",
+    "description": "Echo Storms are brief, unpredictable aftershocks of the original Sundering that occur near Aelthar ruins. They manifest as sudden temperature drops, ghostly winds, and brief flashes of impossible light. Echo Storms last from 30 seconds to 5 minutes, cannot be triggered or predicted by any known method, and occur most frequently on the anniversary of the Sundering. Some Echo Storms contain residual Aelthar memories — fragmentary visions of the past that Veyn-sensitive individuals may experience. The Seer's Order investigates them for clues about the original Sundering.",
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Sundering aftershock phenomenon"
+      },
+      {
+        "label": "Manifestation",
+        "value": "Sudden temperature drops, ghostly winds, and brief flashes of impossible light near Aelthar ruins."
+      },
+      {
+        "label": "Behavior",
+        "value": "Unpredictable and brief (30 seconds to 5 minutes). Cannot be triggered or predicted by known methods; most frequent on the anniversary of the Sundering."
+      },
+      {
+        "label": "Effect",
+        "value": "Some contain residual Aelthar memories — fragmentary, often misleading visions experienced by Veyn-sensitive individuals."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Sundering Storms, The Sundering, Aelthar, The Seers Order, The Sundering Barrier Points"
+      }
+    ]
   }
 ]
