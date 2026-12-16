@@ -45403,5 +45403,125 @@
     "type": "mentioned in",
     "note": "Linked via Lore Connections field",
     "createdAt": "2026-12-09T13:43:03.523Z"
+  },
+  {
+    "id": "link-gen-5124",
+    "source": "Academy Housing Office",
+    "target": "The Academy Dormitory System",
+    "type": "related to",
+    "note": "Housing office handles registration and room assignment for the dormitory system.",
+    "createdAt": "2026-12-16T19:43:27.653Z"
+  },
+  {
+    "id": "link-gen-5125",
+    "source": "Academy Housing Office",
+    "target": "The Academy Grounds",
+    "type": "mentioned in",
+    "note": "Office operates on the Academy grounds.",
+    "createdAt": "2026-12-16T19:43:27.660Z"
+  },
+  {
+    "id": "link-gen-5126",
+    "source": "Academy Housing Office",
+    "target": "Elyndor Academy",
+    "type": "related to",
+    "note": "Administrative office of Elyndor Academy.",
+    "createdAt": "2026-12-16T19:43:27.660Z"
+  },
+  {
+    "id": "link-gen-5127",
+    "source": "Academy Housing Office",
+    "target": "Briar Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.660Z"
+  },
+  {
+    "id": "link-gen-5128",
+    "source": "Academy Housing Office",
+    "target": "Cedar Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.660Z"
+  },
+  {
+    "id": "link-gen-5129",
+    "source": "Academy Housing Office",
+    "target": "Hawthorn Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.660Z"
+  },
+  {
+    "id": "link-gen-5130",
+    "source": "Academy Housing Office",
+    "target": "Willow Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.660Z"
+  },
+  {
+    "id": "link-gen-5131",
+    "source": "Academy Housing Office",
+    "target": "Foxglove Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5132",
+    "source": "Academy Housing Office",
+    "target": "Redfern Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5133",
+    "source": "Academy Housing Office",
+    "target": "Mistwood Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5134",
+    "source": "Academy Housing Office",
+    "target": "Thistledown Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5135",
+    "source": "Academy Housing Office",
+    "target": "Pinecrest Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5136",
+    "source": "Academy Housing Office",
+    "target": "Maple Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5137",
+    "source": "Academy Housing Office",
+    "target": "Moonwake Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-5138",
+    "source": "Academy Housing Office",
+    "target": "Dawnmere Hall",
+    "type": "related to",
+    "note": "Assigns students to this dormitory hall.",
+    "createdAt": "2026-12-16T19:43:27.661Z"
   }
 ]

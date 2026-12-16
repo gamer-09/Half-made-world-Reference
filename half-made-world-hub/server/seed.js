@@ -15975,4 +15975,20 @@ module.exports = [
     ],
     ["nature", "null-zone", "veyn", "hazard", "abyssal-wyrm"],
   ),
+
+  // ============================================================ ACADEMY
+  e(
+    "Academy",
+    "Academy Housing Office",
+    "Dormitory registration and room assignment office",
+    "The Academy Housing Office is the Elyndor Academy office responsible for dormitory registration and room assignment. It manages student placement into the 12 dormitory halls on the Academy grounds and handles room assignments for the duration of a student's study at Elyndor. The office's placement process is not based on race — humans, angels, demons, and other races are housed under the same rules and in the same halls. Through this office, students may request a class-affinity hall or a mixed hall, and room types range from standard shared rooms to private rooms earned through rank and standing.",
+    [
+      { label: "Type", value: "Administrative office (Elyndor Academy)" },
+      { label: "Function", value: "Handles dormitory registration and room assignment for Elyndor students; manages placement into the 12 dormitory halls." },
+      { label: "Assignment Rules", value: "Not race-based; students of any race may be placed in any hall under the same rules. Students may request class-affinity or mixed halls. Shared rooms are standard; private rooms are earned through rank and standing." },
+      { label: "Location", value: "On the Elyndor Academy grounds (exact building not specified in current archive text)." },
+      { label: "Lore Connections", value: "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life, Briar Hall, Cedar Hall, Hawthorn Hall, Willow Hall, Foxglove Hall, Redfern Hall, Mistwood Hall, Thistledown Hall, Pinecrest Hall, Maple Hall, Moonwake Hall, Dawnmere Hall" },
+    ],
+    ["academy", "housing", "dormitory", "registration", "administration"],
+  ),
 ];
