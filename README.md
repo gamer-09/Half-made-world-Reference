@@ -13,11 +13,11 @@ have to live buried in a single document again.
 - **`Half_made world ideas.docx`** â€” the original source document. Everything in the hub was seeded
   from this file; it remains here as the canonical starting reference.
 
-The archive holds **1124 entries across 58 categories** â€” Demon/Angel/Class/Hybrid Skills, Titles,
+The archive holds **1135 entries across 58 categories** â€” Demon/Angel/Class/Hybrid Skills, Titles,
 Rules & Notes, Characters, Classes, Class Progression, Grade System, Rune Star Circles, Monsters,
 Rifts, Locations, Items, Magic Systems, Realms, Coins, Clan, Economy, Organizations, Calendar, Combat
 Mechanics, Laws & Justice, Academy, and many more â€” all browsable, searchable, and editable through
-the UI. **28 characters**, **4473 story links**, and **81 relationships** tie it all together.
+the UI. **30 characters**, **4496 story links**, and **81 relationships** tie it all together.
 
 ## Quick start
 
@@ -89,7 +89,7 @@ Relationships persist in `server/data/relationships.json`.
 ## Story Web
 
 A **Story Web** page shows the *whole story* as one interactive map â€” every realm, location,
-monster, being, rank, item, artifact, character, and plot thread as a node, connected by **4473**
+monster, being, rank, item, artifact, character, and plot thread as a node, connected by **4496**
 colored, arrowed links. Most are provenance `mentioned in` links (one entry's field names another);
 authored relations use specific types like `located in`, `guards`, `rules`, `kills`, `sealed in`,
 `crafted by`, and `story of`. Character relationship links are merged in too.

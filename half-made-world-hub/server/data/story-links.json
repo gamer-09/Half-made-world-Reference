@@ -42775,7 +42775,7 @@
   {
     "id": "link-ruven-1",
     "source": "Bella Ruven",
-    "target": "The Line of Ruven",
+    "target": "House Caelora",
     "type": "member of",
     "label": "Member of",
     "description": "Bella is of the noble Aetherblade line of Ruven.",
@@ -42814,7 +42814,7 @@
   },
   {
     "id": "link-ruven-5",
-    "source": "The Line of Ruven",
+    "source": "House Caelora",
     "target": "Angel Class Hierarchy",
     "type": "part of",
     "label": "Part of",
@@ -42824,7 +42824,7 @@
   },
   {
     "id": "link-ruven-6",
-    "source": "The Line of Ruven",
+    "source": "House Caelora",
     "target": "Aetherblade Lord Angel",
     "type": "related to",
     "label": "Related to",
@@ -42834,7 +42834,7 @@
   },
   {
     "id": "link-ruven-7",
-    "source": "The Line of Ruven",
+    "source": "House Caelora",
     "target": "The Six Pillars of Angel Governance",
     "type": "serves",
     "label": "Serves",
@@ -42844,7 +42844,7 @@
   },
   {
     "id": "link-ruven-8",
-    "source": "The Line of Ruven",
+    "source": "House Caelora",
     "target": "Malakhim",
     "type": "part of",
     "label": "Part of",
@@ -42854,7 +42854,7 @@
   },
   {
     "id": "link-ruven-9",
-    "source": "The Line of Ruven",
+    "source": "House Caelora",
     "target": "Bella Ruven",
     "type": "includes",
     "label": "Includes",
@@ -45523,5 +45523,189 @@
     "type": "related to",
     "note": "Assigns students to this dormitory hall.",
     "createdAt": "2026-12-16T19:43:27.661Z"
+  },
+  {
+    "id": "link-gen-9313391394",
+    "source": "House Caelora",
+    "target": "The Aevorin Dynasty",
+    "type": "part of",
+    "note": "Aevorin royal house.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391395",
+    "source": "House Seralyth",
+    "target": "The Aevorin Dynasty",
+    "type": "part of",
+    "note": "Aevorin royal house.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391396",
+    "source": "House Vaerith",
+    "target": "The Aevorin Dynasty",
+    "type": "part of",
+    "note": "Aevorin royal house.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391397",
+    "source": "House Caldrein",
+    "target": "The Aevorin Dynasty",
+    "type": "part of",
+    "note": "Aevorin royal house.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391398",
+    "source": "House Mirathen",
+    "target": "The Aevorin Dynasty",
+    "type": "part of",
+    "note": "Aevorin royal house.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391399",
+    "source": "House Elorim",
+    "target": "The Aevorin Dynasty",
+    "type": "part of",
+    "note": "Aevorin royal house.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391400",
+    "source": "The Aevorin Dynasty",
+    "target": "The Six Pillars of Angel Governance",
+    "type": "related to",
+    "note": "Six Pillar Seats are held by the six Aevorin houses.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391401",
+    "source": "The Aevorin Dynasty",
+    "target": "Serapharch",
+    "type": "related to",
+    "note": "Serapharch is chosen from the same six houses.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391402",
+    "source": "The Aevorin Dynasty",
+    "target": "Clint Ashborn",
+    "type": "related to",
+    "note": "Current Serapharch during dormant Conclave era.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391403",
+    "source": "Lucen Vaerith",
+    "target": "House Vaerith",
+    "type": "member of",
+    "note": "Royal heir of House Vaerith.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391404",
+    "source": "Lucen Vaerith",
+    "target": "Pinecrest Hall",
+    "type": "resides in",
+    "note": "Placed in Pinecrest Hall at Elyndor Academy.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391405",
+    "source": "Lucen Vaerith",
+    "target": "Elyndor Academy",
+    "type": "attends",
+    "note": "Academy student.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391406",
+    "source": "Dravik Morage",
+    "target": "House Morage",
+    "type": "member of",
+    "note": "Royal heir of House Morage.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391407",
+    "source": "Dravik Morage",
+    "target": "Hawthorn Hall",
+    "type": "resides in",
+    "note": "Placed in Hawthorn Hall at Elyndor Academy.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391408",
+    "source": "Dravik Morage",
+    "target": "Elyndor Academy",
+    "type": "attends",
+    "note": "Academy student.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391409",
+    "source": "Dravik Morage",
+    "target": "Tera Morage",
+    "type": "family of",
+    "note": "Son/heir of Tera Morage (royal line).",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391410",
+    "source": "House Morage",
+    "target": "Tera Morage",
+    "type": "led by",
+    "note": "Mordrach royal line of Tera Morage.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391411",
+    "source": "House Morage",
+    "target": "Demon Realm",
+    "type": "part of",
+    "note": "Ruling royal bloodline of the Demon Realm.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391412",
+    "source": "Clan Vhar'kesh",
+    "target": "Demon Realm",
+    "type": "part of",
+    "note": "Noble demon clan in the Demon Realm.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391413",
+    "source": "Clan Vhar'kesh",
+    "target": "House Morage",
+    "type": "related to",
+    "note": "Publicly loyal to the Mordrach throne; privately seeks leverage.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391414",
+    "source": "Clan Vhar'kesh",
+    "target": "The Eternal Forge",
+    "type": "related to",
+    "note": "War-forge contracts and Corrupted Veyn weaponcraft.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391415",
+    "source": "House Vaerith",
+    "target": "Pinecrest Hall",
+    "type": "influences",
+    "note": "Royal prestige influences Pinecrest Hall noble-protection culture.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
+  },
+  {
+    "id": "link-gen-9313391416",
+    "source": "House Morage",
+    "target": "Hawthorn Hall",
+    "type": "influences",
+    "note": "Royal prestige influences Hawthorn Hall noble-protection culture.",
+    "createdAt": "2026-12-18T02:30:43.964Z"
   }
 ]

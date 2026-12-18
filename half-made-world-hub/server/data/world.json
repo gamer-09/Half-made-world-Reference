@@ -18095,8 +18095,8 @@
     "id": "seed-565",
     "category": "Characters",
     "name": "Bella Ruven",
-    "subtitle": "Jaiden's childhood friend — Aetherblade Lord archer with unusual holy energy",
-    "description": "Jaiden Marlock’s childhood friend, and a Malakhim angel. She was given the class of Archer and attends Elyndor Academy. Jaiden gave her the bow Aerendrel, the Skybound Wrath. Bella was born with an unusually large reservoir of holy energy — far more than any Malakhim should possess at her age, and enough that even senior angels noticed it during her awakening at the Sundering Altar. The reason traces back to the night she was born: Jaiden Marlock, the first angel-demon hybrid, came into the world the same night. The world core’s will — which has no mind but acts to maintain balance — sensed the existence of a being who carried both angelic and demonic aura simultaneously, something the world had never seen and its balance had never accounted for. In response, the core’s will did what it always does when equilibrium is threatened: it pushed back. Not with thought, not with intent, but with a reflexive surge of purified Veyn that flooded the nearest compatible vessel — a newborn Malakhim angel lying in the same ward, in the same city, at the same moment. Bella Ruven absorbed that surge without knowing it, and it settled into her Veyn channels as though it had always been there. She has never been told why her holy energy burns brighter than others of her rank. The Headmaster suspects the truth but has said nothing, because revealing it would mean revealing Jaiden’s nature — and the world core’s response to it — to people who would not understand what that balance means. Bella simply trains harder than everyone else, convinced her strength is talent rather than the world’s immune system reacting to a threat it could not name. Bella is of the Line of Ruven — a Noble Tier house of Aetherblade Lords in the Angel Realm, known by its old name the Caelora — and holds the rank of Aetherblade Lord herself. Her line sponsors her studies at Elyndor and guards the secret of her power as carefully as it guards anything else entrusted to it. She was born at an Angel embassy in the Human Realm, in the same city and the same ward as Jaiden, on the same night.",
+    "subtitle": "Aevorin royal-family archer (House Caelora) — Jaiden's childhood friend",
+    "description": "Jaiden Marlock’s childhood friend, and a Malakhim angel. She was given the class of Archer and attends Elyndor Academy. Jaiden gave her the bow Aerendrel, the Skybound Wrath. Bella was born with an unusually large reservoir of holy energy — far more than any Malakhim should possess at her age, and enough that even senior angels noticed it during her awakening at the Sundering Altar. The reason traces back to the night she was born: Jaiden Marlock, the first angel-demon hybrid, came into the world the same night. The world core’s will — which has no mind but acts to maintain balance — sensed the existence of a being who carried both angelic and demonic aura simultaneously, something the world had never seen and its balance had never accounted for. In response, the core’s will did what it always does when equilibrium is threatened: it pushed back. Not with thought, not with intent, but with a reflexive surge of purified Veyn that flooded the nearest compatible vessel — a newborn Malakhim angel lying in the same ward, in the same city, at the same moment. Bella Ruven absorbed that surge without knowing it, and it settled into her Veyn channels as though it had always been there. She has never been told why her holy energy burns brighter than others of her rank. The Headmaster suspects the truth but has said nothing, because revealing it would mean revealing Jaiden’s nature — and the world core’s response to it — to people who would not understand what that balance means. Bella simply trains harder than everyone else, convinced her strength is talent rather than the world’s immune system reacting to a threat it could not name. Bella is of House Caelora (Ruven line), one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. House Caelora is known by its old name, the Caelora, and holds the Sun/Guard Seat among the Aevorin houses. Bella holds the rank of Aetherblade Lord herself. Her house sponsors her studies at Elyndor and guards the secret of her power as carefully as it guards anything else entrusted to it — both out of family duty and because Bella is a valuable asset in Aevorin politics. She was born at an Angel embassy in the Human Realm, in the same city and the same ward as Jaiden, on the same night.",
     "fields": [
       {
         "label": "Class",
@@ -18128,11 +18128,11 @@
       },
       {
         "label": "Family",
-        "value": "The Line of Ruven — Noble Tier Aetherblade Lords; head Aetherblade Lord Ruven"
+        "value": "House Caelora (Ruven line), Aevorin royal family — head Aetherblade Lord Ruven"
       },
       {
         "label": "Lineage",
-        "value": "Caelora"
+        "value": "Caelora / Ruven line, The Aevorin dynasty (angel royal Serapharch bloodline)"
       },
       {
         "label": "Birthplace",
@@ -18151,10 +18151,12 @@
       "aetherblade",
       "line of ruven",
       "angel realm",
-      "noble"
+      "noble",
+      "royal",
+      "aevorin"
     ],
     "createdAt": "2026-08-12T00:00:00.000Z",
-    "updatedAt": "2026-10-27T13:25:50.686Z"
+    "updatedAt": "2026-12-18T02:29:13.481Z"
   },
   {
     "id": "seed-566",
@@ -37786,21 +37788,25 @@
   {
     "id": "seed-7190",
     "category": "Clan",
-    "name": "The Line of Ruven",
-    "subtitle": "Noble Tier Aetherblade line — the Caelora, elite guard",
-    "description": "The Line of Ruven is a Noble Tier lineage of the Angel Realm — one of the high-ranking Aetherblade Lord houses that sit just beneath the Six Pillars. The line is known both by its old concept-name, the Caelora, and by its current head, the Aetherblade Lord Ruven, who commands an elite strike-and-guard unit rather than a district. Where the Pillars govern districts and armies, the Caelora guard what cannot be risked: key posts, treasured things, and — when the Realm asks — the embassies it keeps in the Human Realm. The line is a military house first and a family second; like all angels it raises its young collectively, and its children take the Vow as one host. When one of its own was born with holy energy no Malakhim should carry, the line did not treat it as a defect. It sponsored the girl — Bella Ruven — sent her to the Academy at Elyndor, and quietly keeps the question of her power to itself, guarding her the way it guards everything else entrusted to the Caelora.",
+    "name": "House Caelora",
+    "subtitle": "Aevorin royal house (Ruven line) — Sun/Guard Seat",
+    "description": "House Caelora is one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. Known by its old line name, the Caelora, and by its current Ruven line leadership under Aetherblade Lord Ruven, it holds the Sun/Guard Seat among the Aevorin houses. The house commands an elite strike-and-guard mandate rather than a district army: where the Six Pillars govern districts and armies, House Caelora guards what cannot be risked — key posts, treasured things, and, when the Realm asks, the embassies it keeps in the Human Realm. As an Aevorin royal house, House Caelora is eligible to present a candidate for the Serapharch throne and to hold one of the six Pillar Seats; the Serapharch is also chosen from these same six houses, making seven chosen seats in total. The house is military and dutiful in public, but pragmatic/opportunist in practice: it protects its own, invests in useful talent, and keeps dangerous secrets when silence serves the house. When Bella Ruven was born with holy energy no Malakhim should carry, House Caelora did not treat it as a defect. It sponsored her, sent her to Elyndor Academy, and quietly keeps the question of her power to itself, guarding her the way it guards everything else entrusted to the Caelora.",
     "fields": [
       {
         "label": "Type",
-        "value": "Noble angel lineage — Angel Realm"
+        "value": "Royal angel house — Aevorin dynasty (Angel Realm)"
       },
       {
-        "label": "Tier",
-        "value": "Noble Tier — high-ranking Aetherblade Lords"
+        "label": "Dynasty",
+        "value": "The Aevorin (one of six Serapharch-blood royal houses)"
       },
       {
-        "label": "Line",
-        "value": "Caelora"
+        "label": "Seat",
+        "value": "Sun/Guard Seat — elite guard, strike, and embassy protection mandate"
+      },
+      {
+        "label": "Line / Also Known As",
+        "value": "Caelora; Ruven line"
       },
       {
         "label": "Head",
@@ -37808,41 +37814,47 @@
       },
       {
         "label": "Role",
-        "value": "Elite strike-and-guard unit (military command)"
+        "value": "Elite strike-and-guard unit (military command); protects key posts, treasures, and Angel embassies in the Human Realm"
       },
       {
-        "label": "Seat",
+        "label": "Political Standing",
+        "value": "Aevorin royal house eligible for a Six Pillars seat and for Serapharch selection (7 chosen seats total: 6 Pillars + 1 Serapharch)."
+      },
+      {
+        "label": "Character",
+        "value": "Good/opportunist in practice — dutiful and protective in public, pragmatic about secrets, assets, and leverage."
+      },
+      {
+        "label": "Base",
         "value": "Upper districts of the Angel Realm; embassy service in the Human Realm"
       },
       {
-        "label": "Status",
-        "value": "Active; Noble Tier standing by military service"
-      },
-      {
         "label": "Notable Members",
-        "value": "Aetherblade Lord Ruven (head); Bella Ruven (sponsored at Elyndor Academy)"
+        "value": "Aetherblade Lord Ruven (head); Bella Ruven (Aevorin royal-family member, sponsored at Elyndor Academy)"
       },
       {
         "label": "Relationship to Bella",
-        "value": "Sponsors and protects her; keeps her anomaly private"
+        "value": "Sponsors and protects her; keeps her anomaly private as both family duty and strategic calculation."
       },
       {
         "label": "Lore Connections",
-        "value": "Angel Class Hierarchy, Aetherblade Lord Angel, The Six Pillars of Angel Governance, Angel Embassy System, Malakhim, Bella Ruven"
+        "value": "The Aevorin Dynasty, Angel Class Hierarchy, Aetherblade Lord Angel, The Six Pillars of Angel Governance, Angel Embassy System, Malakhim, Bella Ruven"
       }
     ],
     "tags": [
       "angel",
+      "royal",
       "noble",
-      "aetherblade",
-      "line of ruven",
+      "aevorin",
+      "house caelora",
       "caelora",
-      "noble tier",
-      "military",
+      "ruven",
+      "aetherblade",
+      "sun seat",
       "angel realm"
     ],
     "createdAt": "2026-10-19T00:00:00.000Z",
-    "updatedAt": "2026-10-19T00:00:00.000Z"
+    "updatedAt": "2026-12-18T02:29:13.481Z"
   },
   {
     "id": "seed-7191",
@@ -38146,11 +38158,11 @@
       },
       {
         "label": "Lore Connections",
-        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life, Dravik Morage"
       },
       {
         "label": "Reputation",
-        "value": "Prestige hall with an unspoken noble-protection culture (not race-based). The reporting student is protected by the Academy; the reporting student's family may still face noble retaliation."
+        "value": "Prestige hall with an unspoken noble-protection culture (not race-based). The reporting student is protected by the Academy; the reporting student's family may still face noble retaliation. Current notorious resident: Dravik Morage (House Morage royal heir)."
       }
     ],
     "tags": [
@@ -38422,11 +38434,11 @@
       },
       {
         "label": "Lore Connections",
-        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life"
+        "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life, Lucen Vaerith"
       },
       {
         "label": "Reputation",
-        "value": "Prestige hall with an unspoken noble-protection culture (not race-based). The reporting student is protected by the Academy; the reporting student's family may still face noble retaliation."
+        "value": "Prestige hall with an unspoken noble-protection culture (not race-based). The reporting student is protected by the Academy; the reporting student's family may still face noble retaliation. Current notorious resident: Lucen Vaerith (House Vaerith royal heir)."
       }
     ],
     "tags": [
@@ -38836,6 +38848,534 @@
       {
         "label": "Lore Connections",
         "value": "The Academy Dormitory System, The Academy Grounds, Elyndor Academy, Academy Daily Life, Briar Hall, Cedar Hall, Hawthorn Hall, Willow Hall, Foxglove Hall, Redfern Hall, Mistwood Hall, Thistledown Hall, Pinecrest Hall, Maple Hall, Moonwake Hall, Dawnmere Hall"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7272",
+    "category": "Angels",
+    "name": "The Aevorin Dynasty",
+    "subtitle": "The six Serapharch-blood royal houses of the Angel Realm",
+    "description": "The Aevorin Dynasty is the ancient Serapharch-blood royal line of the Angel Realm, divided into six Great Houses. These six houses are the only bloodlines considered capable of bearing the First Vow at Serapharch depth. From these same six houses come the realm's seven highest chosen seats: the six Pillars of Angel Governance (one Pillar Seat held by each house) and the Serapharch, who is also chosen from among the six houses. Because the Serapharch seat is singular, there is never more than one ruler at a time; in practice a ruling house keeps its Pillar Seat as well, meaning the house that holds the throne holds two of the seven seats while the other five houses hold one each. When the Serapharch seat is vacant, the houses convene a Conclave of the First Vow at the Cathedral of the First Vow. Each house presents one candidate. The claimant must pass three proofs: Resonance (the First Vow rite accepts the candidate), Recognition (the Six Pillars and court accept the claimant's command, with open combat between Pillars forbidden), and Binding (the realm-binding vow is sworn and sealed into the Chronicle). In the long reign of Clint Ashborn, the Conclave has been dormant for so long that most angels have forgotten another way; the six houses have hardened into arrogant rival courts, grooming heirs and weaponizing their seats while maintaining perfect public piety.",
+    "tags": [
+      "angel",
+      "royal",
+      "dynasty",
+      "aevorin",
+      "serapharch",
+      "six pillars",
+      "governance"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal Serapharch-blood dynasty (Angel Realm)"
+      },
+      {
+        "label": "Houses",
+        "value": "House Caelora, House Seralyth, House Vaerith, House Caldrein, House Mirathen, House Elorim"
+      },
+      {
+        "label": "Seven Chosen Seats",
+        "value": "6 Pillar Seats (one per house) + 1 Serapharch seat = 7 chosen people total. The Serapharch is chosen from the same six houses."
+      },
+      {
+        "label": "Selection Rule",
+        "value": "Conclave of the First Vow when the Serapharch seat is vacant. One candidate per house. Proofs: Resonance, Recognition, Binding."
+      },
+      {
+        "label": "Ruling-House Rule",
+        "value": "The Serapharch seat is singular. The house that produces the Serapharch retains its Pillar Seat, so the ruling house holds 2 of the 7 seats."
+      },
+      {
+        "label": "Current State",
+        "value": "Conclave dormant under Clint Ashborn's long reign; the houses compete through politics, prestige, and marriage/ward alliances."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Six Pillars of Angel Governance, Angel Class Hierarchy, Serapharch, Clint Ashborn, House Caelora, House Seralyth, House Vaerith, House Caldrein, House Mirathen, House Elorim"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7273",
+    "category": "Clan",
+    "name": "House Seralyth",
+    "subtitle": "Aevorin royal house — Dawn Seat",
+    "description": "House Seralyth is one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. It holds the Dawn Seat — Cathedral rite, coronation legitimacy, public holiness. As an Aevorin royal house, House Seralyth is eligible to present a candidate for the Serapharch throne and to hold one of the six Pillar Seats; the Serapharch is also chosen from these same six houses, making seven chosen seats in total. Oversees Cathedral rites, First-Vow ceremonies, and public legitimacy of oaths and coronations. Pious/opportunist — claims moral authority through ritual purity; trades blessings and legitimacy for influence.",
+    "tags": [
+      "angel",
+      "royal",
+      "noble",
+      "aevorin",
+      "angel realm",
+      "house"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal angel house — Aevorin dynasty (Angel Realm)"
+      },
+      {
+        "label": "Dynasty",
+        "value": "The Aevorin (one of six Serapharch-blood royal houses)"
+      },
+      {
+        "label": "Seat",
+        "value": "Dawn Seat — Cathedral rite, coronation legitimacy, public holiness"
+      },
+      {
+        "label": "Head",
+        "value": "High Luminary Seralyth"
+      },
+      {
+        "label": "Role",
+        "value": "Oversees Cathedral rites, First-Vow ceremonies, and public legitimacy of oaths and coronations."
+      },
+      {
+        "label": "Political Standing",
+        "value": "Aevorin royal house eligible for a Six Pillars seat and for Serapharch selection (7 chosen seats total: 6 Pillars + 1 Serapharch)."
+      },
+      {
+        "label": "Character",
+        "value": "Pious/opportunist — claims moral authority through ritual purity; trades blessings and legitimacy for influence."
+      },
+      {
+        "label": "Notable Members",
+        "value": "High Luminary Seralyth (head)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Aevorin Dynasty, Angel Class Hierarchy, The Six Pillars of Angel Governance, Serapharch, Angel Realm"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7274",
+    "category": "Clan",
+    "name": "House Vaerith",
+    "subtitle": "Aevorin royal house — Vow Seat (judgment and sanction)",
+    "description": "House Vaerith is one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. It holds the Vow Seat — oath-law, judgment, sanctions, breach rulings. As an Aevorin royal house, House Vaerith is eligible to present a candidate for the Serapharch throne and to hold one of the six Pillar Seats; the Serapharch is also chosen from these same six houses, making seven chosen seats in total. Interprets oath-law, prosecutes vow breaches, and issues sanctions in the name of order. Evil/arrogant — treats its reading of the Vow as absolute holiness; weaponizes vow-law loopholes to force coercive \"protective\" oaths, brand rivals as oath-breakers, ruin them legally, and bury scandals while posing as the only house worthy of the Serapharch seat.",
+    "tags": [
+      "angel",
+      "royal",
+      "noble",
+      "aevorin",
+      "angel realm",
+      "house"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal angel house — Aevorin dynasty (Angel Realm)"
+      },
+      {
+        "label": "Dynasty",
+        "value": "The Aevorin (one of six Serapharch-blood royal houses)"
+      },
+      {
+        "label": "Seat",
+        "value": "Vow Seat — oath-law, judgment, sanctions, breach rulings"
+      },
+      {
+        "label": "Head",
+        "value": "Lord Inquisitor Vaerith"
+      },
+      {
+        "label": "Role",
+        "value": "Interprets oath-law, prosecutes vow breaches, and issues sanctions in the name of order."
+      },
+      {
+        "label": "Political Standing",
+        "value": "Aevorin royal house eligible for a Six Pillars seat and for Serapharch selection (7 chosen seats total: 6 Pillars + 1 Serapharch)."
+      },
+      {
+        "label": "Character",
+        "value": "Evil/arrogant — treats its reading of the Vow as absolute holiness; weaponizes vow-law loopholes to force coercive \"protective\" oaths, brand rivals as oath-breakers, ruin them legally, and bury scandals while posing as the only house worthy of the Serapharch seat."
+      },
+      {
+        "label": "Notable Members",
+        "value": "Lord Inquisitor Vaerith (head); Lucen Vaerith (Aevorin royal heir, Elyndor Academy student)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Aevorin Dynasty, Angel Class Hierarchy, The Six Pillars of Angel Governance, Serapharch, Angel Realm, Lucen Vaerith, Pinecrest Hall"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7275",
+    "category": "Clan",
+    "name": "House Caldrein",
+    "subtitle": "Aevorin royal house — Crown Seat",
+    "description": "House Caldrein is one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. It holds the Crown Seat — statecraft, succession claims, court alliances. As an Aevorin royal house, House Caldrein is eligible to present a candidate for the Serapharch throne and to hold one of the six Pillar Seats; the Serapharch is also chosen from these same six houses, making seven chosen seats in total. Manages court alliances, succession claims, and inter-house statecraft. Ambitious/opportunist — polite and diplomatic, but measures every alliance by proximity to the throne.",
+    "tags": [
+      "angel",
+      "royal",
+      "noble",
+      "aevorin",
+      "angel realm",
+      "house"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal angel house — Aevorin dynasty (Angel Realm)"
+      },
+      {
+        "label": "Dynasty",
+        "value": "The Aevorin (one of six Serapharch-blood royal houses)"
+      },
+      {
+        "label": "Seat",
+        "value": "Crown Seat — statecraft, succession claims, court alliances"
+      },
+      {
+        "label": "Head",
+        "value": "Lord Regent Caldrein"
+      },
+      {
+        "label": "Role",
+        "value": "Manages court alliances, succession claims, and inter-house statecraft."
+      },
+      {
+        "label": "Political Standing",
+        "value": "Aevorin royal house eligible for a Six Pillars seat and for Serapharch selection (7 chosen seats total: 6 Pillars + 1 Serapharch)."
+      },
+      {
+        "label": "Character",
+        "value": "Ambitious/opportunist — polite and diplomatic, but measures every alliance by proximity to the throne."
+      },
+      {
+        "label": "Notable Members",
+        "value": "Lord Regent Caldrein (head)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Aevorin Dynasty, Angel Class Hierarchy, The Six Pillars of Angel Governance, Serapharch, Angel Realm"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7276",
+    "category": "Clan",
+    "name": "House Mirathen",
+    "subtitle": "Aevorin royal house — Veil Seat",
+    "description": "House Mirathen is one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. It holds the Veil Seat — embassies, intelligence, whispers, external dealings. As an Aevorin royal house, House Mirathen is eligible to present a candidate for the Serapharch throne and to hold one of the six Pillar Seats; the Serapharch is also chosen from these same six houses, making seven chosen seats in total. Controls embassy networks, intelligence channels, and diplomatic whisper-craft beyond the Angel Realm. Calculating/opportunist — charming in public, ruthless with secrets; trades information for leverage.",
+    "tags": [
+      "angel",
+      "royal",
+      "noble",
+      "aevorin",
+      "angel realm",
+      "house"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal angel house — Aevorin dynasty (Angel Realm)"
+      },
+      {
+        "label": "Dynasty",
+        "value": "The Aevorin (one of six Serapharch-blood royal houses)"
+      },
+      {
+        "label": "Seat",
+        "value": "Veil Seat — embassies, intelligence, whispers, external dealings"
+      },
+      {
+        "label": "Head",
+        "value": "Envoy-Mistress Mirathen"
+      },
+      {
+        "label": "Role",
+        "value": "Controls embassy networks, intelligence channels, and diplomatic whisper-craft beyond the Angel Realm."
+      },
+      {
+        "label": "Political Standing",
+        "value": "Aevorin royal house eligible for a Six Pillars seat and for Serapharch selection (7 chosen seats total: 6 Pillars + 1 Serapharch)."
+      },
+      {
+        "label": "Character",
+        "value": "Calculating/opportunist — charming in public, ruthless with secrets; trades information for leverage."
+      },
+      {
+        "label": "Notable Members",
+        "value": "Envoy-Mistress Mirathen (head)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Aevorin Dynasty, Angel Class Hierarchy, The Six Pillars of Angel Governance, Serapharch, Angel Realm"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7277",
+    "category": "Clan",
+    "name": "House Elorim",
+    "subtitle": "Aevorin royal house — Chronicle Seat",
+    "description": "House Elorim is one of the six royal Serapharch-blood houses of the Aevorin dynasty in the Angel Realm. It holds the Chronicle Seat — genealogy, vow-archives, precedent, blood-records. As an Aevorin royal house, House Elorim is eligible to present a candidate for the Serapharch throne and to hold one of the six Pillar Seats; the Serapharch is also chosen from these same six houses, making seven chosen seats in total. Keeps genealogy, vow-archives, blood-records, and precedent that can legitimize or erase claims. Cold/opportunist — appears neutral and scholarly, but controls which truths are preserved, hidden, or \"lost\".",
+    "tags": [
+      "angel",
+      "royal",
+      "noble",
+      "aevorin",
+      "angel realm",
+      "house"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal angel house — Aevorin dynasty (Angel Realm)"
+      },
+      {
+        "label": "Dynasty",
+        "value": "The Aevorin (one of six Serapharch-blood royal houses)"
+      },
+      {
+        "label": "Seat",
+        "value": "Chronicle Seat — genealogy, vow-archives, precedent, blood-records"
+      },
+      {
+        "label": "Head",
+        "value": "Archivist-Lord Elorim"
+      },
+      {
+        "label": "Role",
+        "value": "Keeps genealogy, vow-archives, blood-records, and precedent that can legitimize or erase claims."
+      },
+      {
+        "label": "Political Standing",
+        "value": "Aevorin royal house eligible for a Six Pillars seat and for Serapharch selection (7 chosen seats total: 6 Pillars + 1 Serapharch)."
+      },
+      {
+        "label": "Character",
+        "value": "Cold/opportunist — appears neutral and scholarly, but controls which truths are preserved, hidden, or \"lost\"."
+      },
+      {
+        "label": "Notable Members",
+        "value": "Archivist-Lord Elorim (head)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "The Aevorin Dynasty, Angel Class Hierarchy, The Six Pillars of Angel Governance, Serapharch, Angel Realm"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7278",
+    "category": "Clan",
+    "name": "House Morage",
+    "subtitle": "Mordrach royal bloodline of the Demon Realm",
+    "description": "House Morage is the Mordrach royal bloodline of the Demon Realm, the ruling line of Tera Morage. In a realm where power is seized and held by force, bloodline, and terror, House Morage stands at the apex: its authority comes from the Mordrach throne and from the expectation that Morage heirs will be strong enough to survive demon politics. The house projects absolute dominance and treats weakness as disqualification. Its public loyalty is to the strength of the Demon Realm; its private method is ruthless control, punishment, and the use of fear as inheritance. Younger Morage heirs sent beyond the Demon Realm carry that same royal arrogance with them, expecting deference even where demon law does not formally rule.",
+    "tags": [
+      "demon",
+      "royal",
+      "mordrach",
+      "house morage",
+      "demon realm",
+      "clan"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Royal demon bloodline (Demon Realm)"
+      },
+      {
+        "label": "Rank",
+        "value": "Mordrach royal line"
+      },
+      {
+        "label": "Head / Ruler",
+        "value": "Tera Morage (Mordrach, ruler of the Demon Realm)"
+      },
+      {
+        "label": "Seat",
+        "value": "Demon Realm throne; Obsidian Spires court influence"
+      },
+      {
+        "label": "Character",
+        "value": "Arrogant, ruthless, dominance-first. Treats rank and blood as proof of right."
+      },
+      {
+        "label": "Notable Members",
+        "value": "Tera Morage (ruler); Dravik Morage (royal heir, Elyndor Academy student)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "Tera Morage, Demon Realm, Mordrach, Demon Class Hierarchy, Obsidian Spires, Demon Clan Heraldry, The Demon Bloodline Inheritance, Dravik Morage"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7279",
+    "category": "Clan",
+    "name": "Clan Vhar'kesh",
+    "subtitle": "Demon war-forge noble clan — Corrupted Veyn bloodline",
+    "description": "Clan Vhar'kesh is a powerful noble demon clan of the Obsidian Spires, feared for its war-forge contracts, Corrupted Veyn weaponcraft, and ruthless bloodline discipline. The clan claims ancient worth through strength and survival, measuring demons by what they can dominate and what pain they can endure. Publicly it serves the Demon Realm's war needs and pays respect to the Mordrach throne; privately it treats captives, weaker demons, and even failed kin as fuel for advantage. Clan Vhar'kesh is notorious for \"seasoning\" forge-work and blood rites with suffering — using prisoners and expendable fighters in brutal Corrupted Veyn practices to harden weapons, break rivals, and push bloodline inheritance toward more dangerous heirs. Its arrogance is not courtly; it is predatory, the certainty that power gives the right to consume the weak.",
+    "tags": [
+      "demon",
+      "clan",
+      "noble",
+      "vhar kesh",
+      "corrupted veyn",
+      "obsidian spires",
+      "demon realm"
+    ],
+    "fields": [
+      {
+        "label": "Type",
+        "value": "Noble demon clan (Demon Realm)"
+      },
+      {
+        "label": "Seat",
+        "value": "Obsidian Spires war-forge holdings near major forge supply lines"
+      },
+      {
+        "label": "Head",
+        "value": "Warlord Vhar'kesh (clan patriarch)"
+      },
+      {
+        "label": "Specialty",
+        "value": "Corrupted Veyn weapon contracts, war-forge production, bloodline intimidation"
+      },
+      {
+        "label": "Character",
+        "value": "Evil/arrogant — predatory, dominance-obsessed, treats weaker lives as stock and weapons as worth."
+      },
+      {
+        "label": "Evil Practices",
+        "value": "Captive \"seasoning\" of Corrupted Veyn arms and rites; brutal bloodline culling; coercive debt/blood contracts; sacrifice of expendable fighters for power."
+      },
+      {
+        "label": "Political Stance",
+        "value": "Publicly loyal to the Mordrach throne; privately hoards leverage against rival clans."
+      },
+      {
+        "label": "Lore Connections",
+        "value": "Demon Realm, Tera Morage, House Morage, Demon Clan Heraldry, The Demon Bloodline Inheritance, Obsidian Spires, Demonic Iron, Corrupted Veyn, The Eternal Forge"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7280",
+    "category": "Characters",
+    "name": "Lucen Vaerith",
+    "subtitle": "Aevorin royal heir of House Vaerith — Pinecrest Hall",
+    "description": "Lucen Vaerith is a young master of House Vaerith, one of the six royal Serapharch-blood houses of the Aevorin dynasty. Raised in the Vow Seat's culture of judgment and sanctified authority, Lucen carries himself as if angelic law is a personal instrument. At Elyndor Academy he is polished, articulate, and publicly devout, quick to cite rules, vows, and etiquette when they trap others. In private he is cruel in the way House Vaerith teaches best: not loud violence, but pressure, humiliation, and carefully framed \"breaches\" that make targets look guilty. His royal status and family name make students hesitate to challenge him, and in Pinecrest Hall he benefits from the hall's unspoken noble-protection culture so long as no report reaches the wardens or Head Master.",
+    "tags": [
+      "character",
+      "angel",
+      "royal",
+      "aevorin",
+      "house vaerith",
+      "student",
+      "elyndor academy",
+      "pinecrest hall"
+    ],
+    "fields": [
+      {
+        "label": "Race",
+        "value": "Angel (Aevorin royal bloodline)"
+      },
+      {
+        "label": "House",
+        "value": "House Vaerith (Vow Seat), The Aevorin Dynasty"
+      },
+      {
+        "label": "Role",
+        "value": "Royal heir / young master; Elyndor Academy student"
+      },
+      {
+        "label": "Dormitory",
+        "value": "Pinecrest Hall (Hawthorn/Pinecrest noble-protection culture applies)"
+      },
+      {
+        "label": "Personality",
+        "value": "Arrogant, sanctimonious, calculating. Publicly immaculate; privately coercive and vindictive."
+      },
+      {
+        "label": "Method",
+        "value": "Uses vow-law language, social pressure, and status to corner others into “fault”; avoids leaving clean evidence."
+      },
+      {
+        "label": "Family Ties",
+        "value": "House Vaerith — Lord Inquisitor Vaerith (head)"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "House Vaerith, The Aevorin Dynasty, Pinecrest Hall, The Academy Dormitory System, Elyndor Academy, The Six Pillars of Angel Governance, Angel Class Hierarchy"
+      }
+    ]
+  },
+  {
+    "createdAt": "2026-12-18T02:30:43.964Z",
+    "updatedAt": "2026-12-18T02:30:43.964Z",
+    "id": "seed-7281",
+    "category": "Characters",
+    "name": "Dravik Morage",
+    "subtitle": "Mordrach royal heir of House Morage — Hawthorn Hall",
+    "description": "Dravik Morage is a young master of House Morage, the Mordrach royal bloodline of the Demon Realm and the house of Tera Morage. He was raised to treat dominance as birthright and restraint as weakness. At Elyndor Academy he is blunt, intimidating, and status-obsessed, expecting other students to make room for him because of his royal demon blood. Dravik is not subtle when angered, but he has learned enough court survival to keep his worst impulses just below the line that would force an official report. In Hawthorn Hall he benefits from the hall's unspoken noble-protection culture, using his family's name and the fear of retaliation to make others swallow insults, threats, and “accidents.”",
+    "tags": [
+      "character",
+      "demon",
+      "royal",
+      "mordrach",
+      "house morage",
+      "student",
+      "elyndor academy",
+      "hawthorn hall"
+    ],
+    "fields": [
+      {
+        "label": "Race",
+        "value": "Demon (Mordrach royal bloodline)"
+      },
+      {
+        "label": "House",
+        "value": "House Morage (Mordrach royal line of Tera Morage)"
+      },
+      {
+        "label": "Role",
+        "value": "Royal heir / young master; Elyndor Academy student"
+      },
+      {
+        "label": "Dormitory",
+        "value": "Hawthorn Hall (Hawthorn/Pinecrest noble-protection culture applies)"
+      },
+      {
+        "label": "Personality",
+        "value": "Arrogant, volatile, dominance-driven. Sees deference as owed and disrespect as a challenge."
+      },
+      {
+        "label": "Method",
+        "value": "Intimidation, threats, and status pressure; relies on fear of family retaliation to silence complaints."
+      },
+      {
+        "label": "Family Ties",
+        "value": "Tera Morage (Mordrach, ruler of the Demon Realm); House Morage"
+      },
+      {
+        "label": "Lore Connections",
+        "value": "House Morage, Tera Morage, Demon Realm, Hawthorn Hall, The Academy Dormitory System, Elyndor Academy, Demon Class Hierarchy, Clan Vhar'kesh"
       }
     ]
   }
